@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初期公开说明</title>
+<style>
+:root{
+  --doc-bg:#0f1218; --doc-surface:#171b23; --doc-surface-2:#1d222c;
+  --doc-border:#2c3340; --doc-text:#e7ebf2; --doc-text-2:#a3adbd; --doc-text-3:#727d8e;
+  --doc-accent:#6eb3ea; --doc-teal:#4fc2a0; --doc-warn:#e0a34a; --doc-danger:#e06a6a;
+  --doc-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --doc-mono:"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--doc-bg);color:var(--doc-text);font-family:var(--doc-sans);font-size:14px;line-height:1.75}
+.wrap{max-width:1040px;margin:0 auto;padding:48px 32px 80px}
+header{border-bottom:1px solid var(--doc-border);padding-bottom:22px;margin-bottom:28px}
+h1{font-size:26px;font-weight:500;margin:0 0 10px;line-height:1.4}
+.meta{color:var(--doc-text-3);font-size:12px}
+.toc{background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:12px;padding:18px 22px;margin-bottom:36px}
+.toc h2{font-size:13px;font-weight:500;margin:0 0 10px;color:var(--doc-text-2)}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:36px}
+.toc li{margin:3px 0;font-size:12px;break-inside:avoid}
+.toc a{color:var(--doc-text-2);text-decoration:none}
+.toc a:hover{color:var(--doc-accent)}
+main h2{font-size:19px;font-weight:500;margin:44px 0 16px;padding-top:14px;border-top:1px solid var(--doc-border)}
+main h3{font-size:15px;font-weight:500;margin:28px 0 12px;color:var(--doc-accent)}
+main h4{font-size:14px;font-weight:500;margin:20px 0 10px}
+main p{margin:10px 0}
+main ul,main ol{margin:10px 0;padding-left:24px}
+main li{margin:5px 0}
+blockquote{margin:14px 0;padding:12px 18px;background:var(--doc-surface);border-left:3px solid var(--doc-accent);border-radius:0 8px 8px 0;color:var(--doc-text-2);font-size:13px}
+blockquote p{margin:4px 0}
+code{font-family:var(--doc-mono);font-size:12px;background:var(--doc-surface-2);padding:2px 5px;border-radius:4px;color:var(--doc-teal)}
+pre{background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:10px;padding:16px 18px;overflow-x:auto;margin:14px 0}
+pre code{background:none;padding:0;color:var(--doc-text-2);font-size:12px;line-height:1.6}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:12.5px}
+th,td{border:1px solid var(--doc-border);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--doc-surface-2);color:var(--doc-text);font-weight:500;white-space:nowrap}
+td{color:var(--doc-text-2)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+figure{margin:22px 0;padding:18px;background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:12px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{margin-top:12px;text-align:center;color:var(--doc-text-3);font-size:12px}
+hr{border:0;border-top:1px solid var(--doc-border);margin:32px 0}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);color:var(--doc-text-3);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>初期公开说明</h1>
+<div class="meta">版本 v1.8 · 2026-12-06 · 状态：P0 公开最小集候选稿（只链 P0 四件；含硬件形态图与合作邀请；仍未发布） · Markdown / HTML / SVG 同源生成</div>
+</header>
+<nav class="toc"><h2>目录</h2><ol><li><a href="#sec-2">1. 这份文件是什么、不是什么</a></li><li><a href="#sec-3">2. 三层开放路线</a></li><li><a href="#sec-4">3. P0 现在公开什么</a></li><li><a href="#sec-5">4. 九类契约与字段字典</a></li><li><a href="#sec-6">5. 贡献指南、行为准则、安全披露</a></li><li><a href="#sec-7">6. O-01 到 O-03，大白话</a></li><li><a href="#sec-8">7. 始终不放</a></li><li><a href="#sec-9">8. 和六级计划的关系</a></li><li><a href="#sec-10">9. 结论</a></li><li><a href="#sec-11">10. 本公开包的四件文件</a></li><li><a href="#sec-12">附录 A · 版本登记</a></li></ol></nav>
+<main>
+<h1 id="sec-1">初期公开说明</h1>
+<blockquote><p>版本 v1.8 · 2026-12-06 · 状态：<strong>P0 公开最小集候选稿</strong>（脱敏复核已过；开源安排已全部定稿；仍未发布任何仓库）</p><p>v1.8 简介加入硬件探针形态与配图，附合作邀请结语；公开包增至四件（含硬件形态图），不改任何边界。</p><p>这份文件只讲「刚开始愿意公开什么」。它不是产品说明，不是使用教程，也不是发布公告。</p><p>这里没有真钥匙、真放行记录、真地址、真节点身份或真拓扑；编号只在既有文档里定位。</p></blockquote>
+<p>我们在本地宽带接入与运营商网络之间，建一套自己能掌控的网络服务基础设施：先用探针把网络问题看清，再逐步承担业务逻辑。它同时也是 Mesh 对等网络和分布式智能运行的基础设施——节点对等协作，推理放在外部，边缘只做轻量采样。</p>
+<p>现在公开的是共同语言：四域模型（观测 / 契约 / 推理 / 执行）、九类消息契约的字段结构，以及渐进开放的路线与规则。不公开能直接组网或绕过放行的部分。</p>
+<p>做本地网络自主可控、对等组网、边缘采样或分布式智能的朋友，欢迎按编号讨论、按规则贡献。</p>
+<p>我们也有硬件探针形态产品：把轻量采样能力做成可直接部署的硬件载体，让可信节点有真实的落点。下面这张图只讲形态与用途，不给出接口实现、密钥、放行记录或真实节点信息。</p>
+<figure><svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>硬件多功能探针载体与组网关系（公开示意图）</title>
+<desc>三种轻量探针形态：无线探针、网线探针、USB 网卡探针。它们作为可信节点，配合本地语言模型与前置云服务器，形成自服务、跨中心、多节点的分布式去中心化组网。只讲形态与用途，不给出接口实现、密钥、放行记录与真实节点信息。</desc>
+<defs>
+<marker id="hwp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">硬件多功能探针载体与组网关系</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">三种轻量形态 · 只讲形态与用途，不给出接口实现、密钥与真实节点信息</text>
+
+<rect x="40" y="72" width="256" height="150" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<text x="168" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">无线探针</text>
+<text x="168" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">无线侧轻量采样</text>
+<text x="168" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">不依赖长时稳定在线</text>
+<text x="168" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">可作被动内容源</text>
+<text x="168" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">形态与用途，非产品型号</text>
+
+<rect x="322" y="72" width="256" height="150" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<text x="450" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">网线探针</text>
+<text x="450" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">网线口旁路采样</text>
+<text x="450" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">接入简单</text>
+<text x="450" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">数据面零影响</text>
+<text x="450" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#1E6E55">形态与用途，非产品型号</text>
+
+<rect x="604" y="72" width="256" height="150" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<text x="732" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">USB 网卡探针</text>
+<text x="732" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">外挂网卡形态</text>
+<text x="732" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">低成本扩展</text>
+<text x="732" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">采样式信息源</text>
+<text x="732" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">形态与用途，非产品型号</text>
+
+<line x1="450" y1="222" x2="450" y2="256" stroke="#888780" stroke-width="1.5" marker-end="url(#hwp-arrow)"/>
+
+<rect x="40" y="262" width="820" height="106" rx="11" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="290" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="600" fill="#334155">多个可信节点 · 自服务</text>
+<text x="60" y="316" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">硬件多功能探针载体作为节点，配合本地语言模型与前置云服务器</text>
+<text x="60" y="342" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">形成跨中心、多节点、分布式去中心化的组网模式</text>
+
+<rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">本图为公开示意：不含接口实现、密钥、放行记录、真实节点身份与拓扑。</text>
+
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">公开包新增的第四件文件；与三层开放路线图同属 P0 最小集。</text>
+</svg>
+<figcaption>图 2 · 硬件多功能探针载体与组网关系（公开示意）</figcaption></figure>
+<p>本项目已经初步成形，通过硬件多功能探针载体，本地LLM和前置云服务器，构建了多个可信节点的自服务和分布式去中心化组网模式。后续有很多可能性的商业模式，任何对分布式Mesh网络有兴趣，希望组建跨中心多节点和探讨分布式智能的下一步，请和我们再联系！</p>
+<h2 id="sec-2">1. 这份文件是什么、不是什么</h2>
+<table><thead><tr><th>是</th><th>不是</th></tr></thead><tbody>
+<tr><td>给同道看的第一份入口：看懂这个项目在做什么、按什么规矩对接</td><td>完整规格的替代品</td></tr>
+<tr><td>只公开接口与语言，不公开能直接组网或绕过放行的东西</td><td>可以直接照着连公网的操作手册</td></tr>
+<tr><td>P0 的候选公开稿，过 O-01 后才算可公开</td><td>已经发布、已经启用、已经实测通过的声明</td></tr>
+</tbody></table>
+<h2 id="sec-3">2. 三层开放路线</h2>
+<figure><svg width="100%" viewBox="0 0 900 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>图 1 · 三层开放路线：P0 公开最小集、P1 受控贡献者层、P2 全量开放层</title>
+<desc>从内部未发布状态出发，先过 O-01 脱敏扫描再公开 P0；过 O-02 贡献者协议与编译检查才进入 P1；过 O-03 真板、威胁建模与密钥托管定案才进入 P2。真实密钥、真实放行记录、真实节点身份与拓扑、任何已对外启用状态始终不放。</desc>
+<defs>
+<marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">图 1 · 三层开放路线与门禁 O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">先给接口与语言，不给入口与运行态；上一级不过，不放下一级</text>
+
+<rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">内部状态：全部文档与脚本都在本机，仓库未发布</text>
+<text x="720" y="99" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">起点</text>
+
+<line x1="450" y1="116" x2="450" y2="150" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="119" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="135" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-01：脱敏扫一遍，真实值一个都没有</text>
+
+<rect x="40" y="156" width="820" height="112" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<rect x="56" y="170" width="150" height="84" rx="8" fill="#C6E2FA"/>
+<text x="131" y="201" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">P0</text>
+<text x="131" y="222" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">公开最小集</text>
+<text x="131" y="241" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#0C447C">任何人可见</text>
+<text x="226" y="184" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">放：定位、四域模型、九类契约与字段字典、非敏感图、贡献指南、行为准则、安全披露、路线图</text>
+<text x="226" y="210" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">不放：授权实现、信任与邻居发现、路由选择、密钥托管、运行态配置、真实拓扑与节点身份</text>
+<text x="226" y="236" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B8A">目的：让同道看得懂、能对接；不给出能直接组网的东西</text>
+<text x="226" y="257" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">对应本文件《初期公开说明》</text>
+
+<line x1="450" y1="268" x2="450" y2="302" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="271" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="287" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-02：签协议、骨架能编译、无非授权出站</text>
+
+<rect x="40" y="308" width="820" height="112" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<rect x="56" y="322" width="150" height="84" rx="8" fill="#C8E9D8"/>
+<text x="131" y="353" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">P1</text>
+<text x="131" y="374" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">受控贡献者层</text>
+<text x="131" y="393" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B45">签协议后可见</text>
+<text x="226" y="336" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">放：全部文档、生成器与静态门禁、无安全模块的骨架、测试向量</text>
+<text x="226" y="362" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">不放：核心安全模块、真实放行记录、真实密钥、可直接连公网的配置</text>
+<text x="226" y="388" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#1E6E55">目的：让人能验证、能贡献；但不把入口交出去</text>
+
+<line x1="450" y1="420" x2="450" y2="454" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="423" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="439" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-03：真板跑完、威胁建模与密钥托管定案</text>
+
+<rect x="40" y="460" width="820" height="112" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<rect x="56" y="474" width="150" height="84" rx="8" fill="#F6DDAE"/>
+<text x="131" y="505" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">P2</text>
+<text x="131" y="526" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">全量开放层</text>
+<text x="131" y="545" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7A4E0A">门禁过后可见</text>
+<text x="226" y="488" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">放：脱敏后的全部文档与全部代码</text>
+<text x="226" y="514" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">包括身份签发、信任评估、邻居发现、路由、鉴权放行、任务调度与推理编排</text>
+<text x="226" y="540" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A5A12">条件：L4 完成 + V-45 / V-48 真板通过 + 威胁建模与密钥托管定案</text>
+<text x="226" y="561" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">跑通也不自动放行；真实值永远不放</text>
+
+<rect x="40" y="594" width="820" height="46" rx="9" fill="#FDECEC" stroke="#E39A9A" stroke-width="1.5"/>
+<text x="60" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12.5" font-weight="600" fill="#8A2020">始终不放：</text>
+<text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">真实密钥 · 真实放行记录 · 真实节点身份与拓扑 · 任何「已对外启用」状态</text>
+<text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">六级计划不变</text>
+
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">开源前的安排已全部定稿；O-01–O-03 是开放门禁，两套安排各管各的。</text>
+</svg>
+<figcaption>图 1 · 三层开放路线与门禁 O-01–O-03</figcaption></figure>
+<p>先给接口与语言，不给入口与运行态。上一级不过，不放下一级；「全部开放内容」不等于「全部秘密」。</p>
+<table><thead><tr><th>层</th><th>谁看得到</th><th>一句话</th></tr></thead><tbody>
+<tr><td><strong>P0 公开最小集</strong></td><td>所有人</td><td>给共同语言，吸引同道</td></tr>
+<tr><td><strong>P1 受控贡献者层</strong></td><td>签贡献者协议的人</td><td>给全文档与骨架，让人能验证与贡献</td></tr>
+<tr><td><strong>P2 全量开放层</strong></td><td>所有人</td><td>门禁过了，放脱敏后的全部内容</td></tr>
+</tbody></table>
+<h2 id="sec-4">3. P0 现在公开什么</h2>
+<table><thead><tr><th>类别</th><th>公开内容</th><th>不公开的部分</th></tr></thead><tbody>
+<tr><td>定位</td><td>本地宽带接入与运营商网络之间做一套自己能掌控的网络服务；先感知问题，再逐步承担业务逻辑</td><td>任何真实网络位置与在线节点</td></tr>
+<tr><td>四域模型</td><td>观测 / 契约 / 推理 / 执行四域；M1–M4 四形态；DEP-L / S / H 三档</td><td>哪些节点在跑、跑在哪</td></tr>
+<tr><td>契约</td><td>九类结构化消息的字段与枚举</td><td>真密钥、真放行记录、真值</td></tr>
+<tr><td>字段字典</td><td>编号、类型、取值范围、「无自由文本」规则</td><td>可直连的实现代码</td></tr>
+<tr><td>图</td><td>非敏感图：指标体系、四域分体、心跳与消息、三层开放路线</td><td>真实拓扑与地址</td></tr>
+<tr><td>治理</td><td>贡献指南、行为准则、安全披露渠道、许可</td><td>仓库入口按已定规则写：GitHub 主站，其他平台只读镜像；具体仓库名与 URL 待建仓后补</td></tr>
+</tbody></table>
+<h2 id="sec-5">4. 九类契约与字段字典</h2>
+<p>下面只给结构和用途，不给任何真实值。字段一律结构化，没有自由文本字段。</p>
+<table><thead><tr><th>契约</th><th>干什么用</th><th>主要字段（结构）</th></tr></thead><tbody>
+<tr><td><code>ProbeSample</code></td><td>探针上报一条观测</td><td><code>site_id</code>、<code>ts_ms</code>、<code>metric_id</code>、<code>value</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>MeasureTask</code></td><td>后台下发一次测量任务</td><td><code>task_id</code>、<code>target_id</code>、<code>kind</code>、<code>deadline_ms</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>DomainEnvelope</code></td><td>四域之间封消息</td><td><code>src_domain</code>、<code>dst_domain</code>、<code>msg_type</code>、<code>body_ref</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>Heartbeat</code></td><td>探针报活与状态</td><td><code>site_id</code>、<code>seq</code>、<code>state_ms</code>、<code>status</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>AsyncEnvelope</code></td><td>异步消息单连接双向帧</td><td><code>stream_id</code>、<code>msg_id</code>、<code>kind</code>、<code>payload_ref</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>SourceWindow</code></td><td>信息源授权时间窗</td><td><code>source_id</code>、<code>window_start_ms</code>、<code>window_end_ms</code>、<code>scope</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>SourceSample</code></td><td>信息源取回的一条内容摘要</td><td><code>source_id</code>、<code>content_id</code>、<code>ts_ms</code>、<code>status</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>SourceContentMeta</code></td><td>内容元数据</td><td><code>content_id</code>、<code>mime</code>、<code>length</code>、<code>hash</code>、<code>schema_ver</code></td></tr>
+<tr><td><code>AccessGrant</code></td><td>用户按次放行的那一次访问</td><td><code>grant_id</code>、<code>source_id</code>、<code>action</code>、<code>valid_until_ms</code>、<code>revoked</code>、<code>schema_ver</code></td></tr>
+</tbody></table>
+<blockquote><p><code>AccessGrant</code> 只公开字段形状；真实放行记录、真实密钥、真实身份一律不公开。</p></blockquote>
+<h2 id="sec-6">5. 贡献指南、行为准则、安全披露</h2>
+<ul><li><strong>贡献指南</strong>：平台与维护权已经定稿——GitHub 主站提 PR、逐条 PR 复核，其他平台只读镜像；具体仓库入口待建仓后补。现在只约定两件事：按编号讨论，不把真实网络值贴进公开材料。</li><li><strong>行为准则</strong>：对事不对人；不拿这套东西做未授权接入；不公开他人真实节点信息。</li><li><strong>安全披露渠道</strong>：仓库公开后，用仓库的安全披露入口提交；本文件不写任何真实邮箱或联系人。</li><li><strong>许可已定稿</strong>：代码 Apache-2.0（第 3 条专利授权、第 4(c)(d) 署名与 NOTICE 保留）；文档 CC BY-SA 4.0（ShareAlike，改编须同协议）。</li></ul>
+<h2 id="sec-7">6. O-01 到 O-03，大白话</h2>
+<table><thead><tr><th>门禁</th><th>大白话</th><th>没过怎么办</th></tr></thead><tbody>
+<tr><td><strong>O-01 最小集可公开</strong></td><td>把准备公开的这一小包过一遍筛子：有没有真钥匙、真放行记录、真地址、真节点身份。一个都没有，才允许发出去；有一个，就先别发。</td><td>不发布，退回内部审核</td></tr>
+<tr><td><strong>O-02 贡献者层</strong></td><td>外人想进里面一层，先说清楚来干什么、答应按规矩来；给他的骨架能编译，但里面没有能直接上网或放行的开关。两条都做到，才给全文档和骨架。</td><td>只留 P0</td></tr>
+<tr><td><strong>O-03 全量开放</strong></td><td>核心代码要等真板跑完、威胁想明白、钥匙怎么管定下来、关键验收真过了，才全部放出来。跑通也不等于放行，真实值永远不放。</td><td>核心模块继续留在 P2</td></tr>
+</tbody></table>
+<p>O-01–O-03 是<strong>开放门禁</strong>，管的是「哪一层现在能公开」。开源前的安排已经拍板：平台、许可、L0 时机、硬件文件范围、维护与发布权都有结论。这里不再用内部编号称呼它们。</p>
+<h2 id="sec-8">7. 始终不放</h2>
+<ul><li>真实的 <code>AccessGrant</code> 放行记录、真实密钥、任何「已对外启用」状态。</li><li>真实节点身份、真实拓扑、真实地址。</li><li>任何把「能力验证」写成「正式启用」的表述，以及任何 V 项通过主张。</li><li>上游对 N / A 探针的「无默认路由 / 零公网入站」原句——公开的是副本，不是删改权。</li></ul>
+<h2 id="sec-9">8. 和六级计划的关系</h2>
+<table><thead><tr><th>级</th><th>P0 怎么处理</th></tr></thead><tbody>
+<tr><td>L0 文档先行</td><td>P0 只放本文件这一小包；全文档留在 P1</td></tr>
+<tr><td>L1 契约与字段</td><td>P0 公开字段形状，不放真实值</td></tr>
+<tr><td>L2 工具链</td><td>留在 P1</td></tr>
+<tr><td>L3 参考实现骨架</td><td>留在 P1，安全模块留 P2</td></tr>
+<tr><td>L4 真板台架数据</td><td>只放脱敏结果，原始记录按 O-03 后处理</td></tr>
+<tr><td>L5 运行态服务</td><td>留在 P2；真实值永不公开</td></tr>
+</tbody></table>
+<h2 id="sec-10">9. 结论</h2>
+<ol><li>P0 只给同道能对接的语言，不给能直接组网或绕过放行的东西。</li><li>三层开放按 O-01 → O-02 → O-03 逐级走，上一级不过不放下一级。</li><li>真实密钥、真实放行记录、真实节点身份与拓扑、任何「已对外启用」状态，三层都不放。</li><li>本文件仍是<strong>候选公开稿</strong>，尚未发布任何仓库；O-01 没过之前不对外发布。</li></ol>
+<h2 id="sec-11">10. 本公开包的四件文件</h2>
+<p>本页只链下面四件，都是 P0 最小集；不链任何全文规格、审核材料或真实值。</p>
+<table><thead><tr><th>文件</th><th>作用</th></tr></thead><tbody>
+<tr><td><a href="初期公开说明.html">初期公开说明.html</a></td><td>本页，公开说明的网页版</td></tr>
+<tr><td><a href="初期公开说明.md">初期公开说明.md</a></td><td>同一份说明的源文件，便于复核与引用</td></tr>
+<tr><td><a href="fig-three-layer-open.svg">fig-three-layer-open.svg</a></td><td>三层开放路线与 O-01–O-03 门禁图</td></tr>
+<tr><td><a href="fig-probe-hardware-public.svg">fig-probe-hardware-public.svg</a></td><td>硬件多功能探针载体与组网关系（公开示意）</td></tr>
+</tbody></table>
+<p>公开入口另由 <code>公开入口页.html</code> 承担，它同样只链这四件；脱敏复核已闭合、开源安排已全部定稿，仍待仓库建立后才对外发布。</p>
+<h2 id="sec-12">附录 A · 版本登记</h2>
+<table><thead><tr><th>版本</th><th>日期</th><th>内容</th></tr></thead><tbody>
+<tr><td>v1.0</td><td>2026-12-06</td><td>首次成文：P0 公开最小集、九类契约字段形状、三层开放图、O-01–O-03 白话、始终不放清单</td></tr>
+<tr><td>v1.1</td><td>2026-12-06</td><td>新增 §10 公开包三件：本页只链 P0 的 MD / HTML / SVG；不改任何规格、裁定与边界</td></tr>
+<tr><td>v1.2</td><td>2026-12-06</td><td>同步平台 / 许可 / 发布权定稿：GitHub 主站 + 只读镜像、许可已定、单人发布逐条 PR 复核；不改任何规格与结论</td></tr>
+<tr><td>v1.3</td><td>2026-12-06</td><td>增设项目简介（定位 / 四域 / 契约 / 邀请同好），与入口页逐字一致；不改任何规格与边界</td></tr>
+<tr><td>v1.4</td><td>2026-12-06</td><td>公开面编号简化：正文裸编号改为事项名；不改任何规格、裁定与边界</td></tr>
+<tr><td>v1.5</td><td>2026-12-06</td><td>同步两项开源安排定稿；公开包仍只链三件，不改任何边界</td></tr>
+<tr><td>v1.6</td><td>2026-12-06</td><td>删除公开面全部 S 编号，改以事项名表述；公开包仍只链三件，不改任何边界</td></tr>
+<tr><td>v1.7</td><td>2026-12-06</td><td>公开面只保留实际用到的编号族，各节已自带解释；公开包仍只链三件，不改任何边界</td></tr>
+<tr><td>v1.8</td><td>2026-12-06</td><td>简介加入硬件探针形态与配图、合作邀请结语；公开包增至四件；无型号 / 价格 / 内部编号 / 真实值</td></tr>
+</tbody></table>
+</main>
+<footer>初期公开说明 v1.8 · 本页由 Markdown 源文件机械生成，MD 与 HTML 内容一致</footer>
+</div>
+</body>
+</html>

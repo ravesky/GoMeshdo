@@ -1,0 +1,24 @@
+GoMeshdo 项目
+Copyright 2026 Ravesky
+
+本仓库采用双许可，按文件类型分别适用：
+
+1. 代码（源代码、脚本、配置文件、proto 契约等）
+   适用 Apache License, Version 2.0。
+   完整条款见仓库根目录 LICENSE 文件。
+   依据 Apache-2.0 第 4(c) 条保留版权、专利、商标与归属声明；
+   依据第 4(d) 条，NOTICE 文件随分发保留。
+
+2. 文档（设计说明、规格、公开说明、图示 SVG 等）
+   适用 Creative Commons Attribution-ShareAlike 4.0 International
+   (CC BY-SA 4.0)。
+   完整法律条款见仓库根目录 LICENSE-DOCS 文件。
+   署名要求见 CC BY-SA 4.0 第 3(a) 条；
+   改编须按 ShareAlike（第 3(b) 条）以相同协议发布。
+
+公开包（release-p0/ 目录）内的文件均为文档与公开示意图，
+适用 CC BY-SA 4.0；其中不含任何代码。
+
+署名说明：版权所有者使用账号名 Ravesky，非实名。
+著作权署名不要求使用身份证姓名；账号名、提交记录与公开发布记录
+构成权利归属的证据链。

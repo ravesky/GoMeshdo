@@ -1,0 +1,37 @@
+# 只读镜像单向同步：GitHub 主站 → Gitee / CNB
+# 依据：建仓清单 §4（定时任务 git push --mirror，用户 2026-12-06 选定）
+# 凭据：仓库 Settings → Secrets and variables → Actions 里加
+#   MIRROR_GITEE_URL = 带 token 的 Gitee 仓库 git URL（当前已建镜像）
+#   MIRROR_CNB_URL   = 带 token 的 CNB 仓库 git URL（当前未建，留位；晚加只需补此 Secret）
+# 本文件不含任何真实 URL、token 或节点地址；未配置的镜像自动跳过。
+
+name: Mirror to read-only platforms
+
+on:
+  schedule:
+    - cron: '0 3 * * *'   # 每天 UTC 03:00 = 北京时间 11:00
+  workflow_dispatch:      # 可手动触发
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    env:
+      GIT_TERMINAL_PROMPT: '0'
+      MIRROR_GITEE_URL: ${{ secrets.MIRROR_GITEE_URL }}
+      MIRROR_CNB_URL: ${{ secrets.MIRROR_CNB_URL }}
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push mirror to Gitee
+        if: env.MIRROR_GITEE_URL != ''
+        run: git push --mirror "$MIRROR_GITEE_URL"
+
+      - name: Push mirror to CNB
+        if: env.MIRROR_CNB_URL != ''
+        run: git push --mirror "$MIRROR_CNB_URL"

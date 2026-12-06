@@ -1,0 +1,62 @@
+<svg width="100%" viewBox="0 0 900 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>图 1 · 三层开放路线：P0 公开最小集、P1 受控贡献者层、P2 全量开放层</title>
+<desc>从内部未发布状态出发，先过 O-01 脱敏扫描再公开 P0；过 O-02 贡献者协议与编译检查才进入 P1；过 O-03 真板、威胁建模与密钥托管定案才进入 P2。真实密钥、真实放行记录、真实节点身份与拓扑、任何已对外启用状态始终不放。</desc>
+<defs>
+<marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">图 1 · 三层开放路线与门禁 O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">先给接口与语言，不给入口与运行态；上一级不过，不放下一级</text>
+
+<rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">内部状态：全部文档与脚本都在本机，仓库未发布</text>
+<text x="720" y="99" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">起点</text>
+
+<line x1="450" y1="116" x2="450" y2="150" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="119" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="135" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-01：脱敏扫一遍，真实值一个都没有</text>
+
+<rect x="40" y="156" width="820" height="112" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<rect x="56" y="170" width="150" height="84" rx="8" fill="#C6E2FA"/>
+<text x="131" y="201" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">P0</text>
+<text x="131" y="222" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">公开最小集</text>
+<text x="131" y="241" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#0C447C">任何人可见</text>
+<text x="226" y="184" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">放：定位、四域模型、九类契约与字段字典、非敏感图、贡献指南、行为准则、安全披露、路线图</text>
+<text x="226" y="210" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">不放：授权实现、信任与邻居发现、路由选择、密钥托管、运行态配置、真实拓扑与节点身份</text>
+<text x="226" y="236" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B8A">目的：让同道看得懂、能对接；不给出能直接组网的东西</text>
+<text x="226" y="257" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">对应本文件《初期公开说明》</text>
+
+<line x1="450" y1="268" x2="450" y2="302" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="271" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="287" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-02：签协议、骨架能编译、无非授权出站</text>
+
+<rect x="40" y="308" width="820" height="112" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<rect x="56" y="322" width="150" height="84" rx="8" fill="#C8E9D8"/>
+<text x="131" y="353" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">P1</text>
+<text x="131" y="374" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">受控贡献者层</text>
+<text x="131" y="393" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B45">签协议后可见</text>
+<text x="226" y="336" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">放：全部文档、生成器与静态门禁、无安全模块的骨架、测试向量</text>
+<text x="226" y="362" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">不放：核心安全模块、真实放行记录、真实密钥、可直接连公网的配置</text>
+<text x="226" y="388" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#1E6E55">目的：让人能验证、能贡献；但不把入口交出去</text>
+
+<line x1="450" y1="420" x2="450" y2="454" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="423" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="439" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-03：真板跑完、威胁建模与密钥托管定案</text>
+
+<rect x="40" y="460" width="820" height="112" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<rect x="56" y="474" width="150" height="84" rx="8" fill="#F6DDAE"/>
+<text x="131" y="505" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">P2</text>
+<text x="131" y="526" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">全量开放层</text>
+<text x="131" y="545" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7A4E0A">门禁过后可见</text>
+<text x="226" y="488" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">放：脱敏后的全部文档与全部代码</text>
+<text x="226" y="514" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">包括身份签发、信任评估、邻居发现、路由、鉴权放行、任务调度与推理编排</text>
+<text x="226" y="540" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A5A12">条件：L4 完成 + V-45 / V-48 真板通过 + 威胁建模与密钥托管定案</text>
+<text x="226" y="561" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">跑通也不自动放行；真实值永远不放</text>
+
+<rect x="40" y="594" width="820" height="46" rx="9" fill="#FDECEC" stroke="#E39A9A" stroke-width="1.5"/>
+<text x="60" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12.5" font-weight="600" fill="#8A2020">始终不放：</text>
+<text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">真实密钥 · 真实放行记录 · 真实节点身份与拓扑 · 任何「已对外启用」状态</text>
+<text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">六级计划不变</text>
+
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">开源前的安排已全部定稿；O-01–O-03 是开放门禁，两套安排各管各的。</text>
+</svg>
