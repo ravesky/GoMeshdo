@@ -10,14 +10,20 @@ Copyright 2026 Ravesky
    依据第 4(d) 条，NOTICE 文件随分发保留。
 
 2. 文档（设计说明、规格、公开说明、图示 SVG 等）
-   适用 Creative Commons Attribution-ShareAlike 4.0 International
-   (CC BY-SA 4.0)。
+   适用 Creative Commons Attribution 4.0 International (CC BY 4.0)。
    完整法律条款见仓库根目录 LICENSE-DOCS 文件。
-   署名要求见 CC BY-SA 4.0 第 3(a) 条；
-   改编须按 ShareAlike（第 3(b) 条）以相同协议发布。
+   署名要求见 CC BY 4.0 第 3(a) 条。
+   CC BY 4.0 不设相同方式共享条款：使用者可商用、可改编、
+   可将改编结果以其他许可或私有方式发布，只需保留署名。
 
 公开包（release-p0/ 目录）内的文件均为文档与公开示意图，
-适用 CC BY-SA 4.0；其中不含任何代码。
+适用 CC BY 4.0；其中不含任何代码。
+
+专利：本项目当前不主张专利，不设专利许可或专利主张条款。
+如日后有专利，将另行发布，不在本仓库许可范围内。
+
+商标：GoMeshdo 名称与标识不在任何许可授权范围内。
+Apache-2.0 第 6 条与 CC BY 4.0 均不授予商标使用权。
 
 署名说明：版权所有者使用账号名 Ravesky，非实名。
 著作权署名不要求使用身份证姓名；账号名、提交记录与公开发布记录

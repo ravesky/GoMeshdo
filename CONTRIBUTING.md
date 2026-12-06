@@ -17,7 +17,21 @@
 ## 贡献内容的许可
 
 - 提交代码即表示同意其按 Apache License, Version 2.0 发布（见 `LICENSE`）。
-- 提交文档即表示同意其按 Creative Commons Attribution-ShareAlike 4.0 International 发布（见 `LICENSE-DOCS`）。
+- 提交文档即表示同意其按 Creative Commons Attribution 4.0 International（CC BY 4.0）发布（见 `LICENSE-DOCS`）。
+
+## 每条 PR 必须满足的两项声明
+
+这两项用于确保贡献来源清楚、权利可以追溯，避免日后出现反向的权益主张：
+
+1. **贡献者来源声明（DCO）**：每条提交的 commit message 末尾加一行
+   `Signed-off-by: 姓名 <邮箱>`（用你本人的真实姓名与邮箱）。
+   这一行表示你确认：这份贡献是你自己写的，或你有权按本仓库许可提交它。
+   没有这一行的 PR 不予合并。
+2. **第三方代码来源说明**：如果贡献里包含来自其他项目、示例或他人的代码或文档，
+   必须在 PR 里写明来源与原始许可。不得把不兼容本仓库许可的内容（如 GPL 系列代码）
+   混入；来源不清的内容不予合并。
+
+发布者逐条复核这两项；复核不针对人，只针对来源与许可是否清楚。
 
 ## 边界
 

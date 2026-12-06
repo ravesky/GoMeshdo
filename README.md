@@ -56,6 +56,8 @@
 本仓库采用双许可，按文件类型分别适用：
 
 - **代码**（源代码、脚本、配置文件、契约等）适用 Apache License, Version 2.0，见 `LICENSE`。
-- **文档**（设计说明、规格、公开说明、图示 SVG 等）适用 Creative Commons Attribution-ShareAlike 4.0 International，见 `LICENSE-DOCS`。
+- **文档**（设计说明、规格、公开说明、图示 SVG 等）适用 Creative Commons Attribution 4.0 International（CC BY 4.0），见 `LICENSE-DOCS`。
 
-署名与归属见 `NOTICE`。
+两者均允许商用、可改编。文档署名即可，改编结果可用其他许可或私有方式发布。
+
+本项目当前不主张专利，如日后有专利另行发布；`GoMeshdo` 名称与标识不在任何许可授权范围内。署名与归属见 `NOTICE`。
