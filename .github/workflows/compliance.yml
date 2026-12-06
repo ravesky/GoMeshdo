@@ -1,0 +1,66 @@
+name: Contribution compliance (DCO + CLA)
+
+# 在 PR 上校验两项：每条 commit 的 DCO 签名、作者在 CLA_SIGNATURES.md 的签署记录。
+# 本文件不含任何真实 URL / token / 节点地址；只读仓库内容，不写、不推送。
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  dco:
+    name: DCO sign-off
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Every commit carries Signed-off-by
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          missing=0
+          while IFS= read -r sha; do
+            if ! git log -1 --format='%B' "$sha" | grep -q '^Signed-off-by: .\+ <.\+@.\+>'; then
+              echo "Missing DCO sign-off on commit $sha"
+              missing=1
+            fi
+          done < <(git rev-list "$BASE_SHA..$HEAD_SHA")
+          if [ "$missing" -ne 0 ]; then
+            echo "DCO check failed: add 'Signed-off-by: Name <email>' to every commit message."
+            exit 1
+          fi
+          echo "DCO check passed."
+
+  cla:
+    name: CLA signature
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Author is listed in CLA_SIGNATURES.md
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          set -euo pipefail
+          if [ -z "$PR_AUTHOR" ]; then
+            echo "Cannot determine PR author."; exit 1
+          fi
+          if grep -Fq -- "$PR_AUTHOR" CLA_SIGNATURES.md; then
+            echo "CLA signature found for $PR_AUTHOR."
+          else
+            echo "CLA signature missing for $PR_AUTHOR."
+            echo "Accept the CLA in a PR comment as described in CLA.md, then wait for the maintainer to record it."
+            exit 1
+          fi
