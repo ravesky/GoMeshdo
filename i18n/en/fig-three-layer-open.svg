@@ -1,0 +1,62 @@
+<svg width="100%" viewBox="0 0 900 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Figure 1 · Three-tier opening path: P0 public minimum set, P1 controlled contributor tier, P2 full opening tier</title>
+<desc>From an internal unpublished state, first pass the O-01 desensitization sweep before publishing P0; pass O-02 contributor agreement and compilation checks before P1; pass O-03 real-board runs, threat modeling, and key custody before P2. Real keys, real authorization records, real node identities and topology, and any enabled-for-external-use status are never published.</desc>
+<defs>
+<marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Figure 1 · Three-tier opening path and gates O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Interface and language first; no entry point or running state. No tier opens before the previous one passes</text>
+
+<rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">Internal state: all documents and scripts are local; repository not published</text>
+<text x="720" y="99" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">Start</text>
+
+<line x1="450" y1="116" x2="450" y2="150" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="119" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="135" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-01: desensitization sweep, not one real value remains</text>
+
+<rect x="40" y="156" width="820" height="112" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<rect x="56" y="170" width="150" height="84" rx="8" fill="#C6E2FA"/>
+<text x="131" y="201" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">P0</text>
+<text x="131" y="222" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Public minimum set</text>
+<text x="131" y="241" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#0C447C">Visible to anyone</text>
+<text x="226" y="184" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">In: positioning, four-domain model, nine contract types and field dictionary, non-sensitive figures, contributing guide, code of conduct, security disclosure, roadmap</text>
+<text x="226" y="210" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">Out: authorization implementation, trust and neighbor discovery, routing, key custody, runtime configuration, real topology and node identities</text>
+<text x="226" y="236" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B8A">Purpose: peers can understand and integrate; nothing that enables direct networking</text>
+<text x="226" y="257" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">See 'Initial Public Disclosure' in this package</text>
+
+<line x1="450" y1="268" x2="450" y2="302" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="271" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="287" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-02: agreement signed, skeleton compiles, no unauthorized outbound</text>
+
+<rect x="40" y="308" width="820" height="112" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<rect x="56" y="322" width="150" height="84" rx="8" fill="#C8E9D8"/>
+<text x="131" y="353" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">P1</text>
+<text x="131" y="374" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Controlled contributor tier</text>
+<text x="131" y="393" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B45">Visible after signing</text>
+<text x="226" y="336" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">In: all documents, generator and static gates, skeleton without security modules, test vectors</text>
+<text x="226" y="362" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">Out: core security modules, real authorization records, real keys, configurations that can reach the public network</text>
+<text x="226" y="388" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#1E6E55">Purpose: people can verify and contribute; the entry point stays back</text>
+
+<line x1="450" y1="420" x2="450" y2="454" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="423" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="439" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-03: real-board runs complete, threat modeling and key custody settled</text>
+
+<rect x="40" y="460" width="820" height="112" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<rect x="56" y="474" width="150" height="84" rx="8" fill="#F6DDAE"/>
+<text x="131" y="505" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">P2</text>
+<text x="131" y="526" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Full opening tier</text>
+<text x="131" y="545" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7A4E0A">Visible after gates pass</text>
+<text x="226" y="488" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">In: all desensitized documents and all code</text>
+<text x="226" y="514" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">Including identity issuance, trust evaluation, neighbor discovery, routing, authentication and authorization, task scheduling, inference orchestration</text>
+<text x="226" y="540" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A5A12">Conditions: L4 complete + V-45 / V-48 real-board passed + threat modeling and key custody settled</text>
+<text x="226" y="561" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">A passing run does not authorize release; real values are never published</text>
+
+<rect x="40" y="594" width="820" height="46" rx="9" fill="#FDECEC" stroke="#E39A9A" stroke-width="1.5"/>
+<text x="60" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12.5" font-weight="600" fill="#8A2020">Never published:</text>
+<text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">Real keys · real authorization records · real node identities and topology · any 'enabled for external use' status</text>
+<text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">Six-tier plan unchanged</text>
+
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">Pre-open-source arrangements are finalized; O-01–O-03 are opening gates, each set governs its own scope.</text>
+</svg>

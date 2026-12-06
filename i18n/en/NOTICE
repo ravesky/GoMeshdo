@@ -1,0 +1,22 @@
+GoMeshdo Project
+Copyright 2026 Ravesky
+
+[中文](../../NOTICE) · **English**
+
+In case of any difference, the Chinese version at the repository root is the original and governs.
+
+This repository uses a dual license, applied by file type:
+
+1. Code (source, scripts, configuration files, proto contracts, etc.) is under the Apache License, Version 2.0. The full terms are in the LICENSE file at the repository root. Copyright, patent, trademark, and attribution notices are retained under section 4(c) of Apache-2.0; under section 4(d), this NOTICE file is retained with distributions.
+
+2. Documents (design notes, specifications, public disclosures, SVG figures, etc.) are under Creative Commons Attribution 4.0 International (CC BY 4.0). The full legal terms are in the LICENSE-DOCS file at the repository root. Attribution requirements are in section 3(a) of CC BY 4.0. CC BY 4.0 has no ShareAlike clause: users may use commercially, adapt, and release adaptations under other licenses or privately, provided attribution is retained.
+
+All files in the public package (release-p0/) are documents and public illustration figures, under CC BY 4.0; they contain no code.
+
+Patents: this project currently asserts no patent rights and sets out no patent license or patent assertion terms. If patents arise later, they will be published separately and are outside the license scope of this repository.
+
+Trademarks: the GoMeshdo name and marks are not covered by any license grant. Neither section 6 of Apache-2.0 nor CC BY 4.0 grants trademark rights.
+
+Enforcement restraint: this project reserves the rights set out above, but legal action is a last resort. For contributors and users who use, adapt, or commercialize in accordance with this repository's licenses, we do not initiate claims or lawsuits. When a possible problem is found, we first communicate and explain the issue, and allow a period for remedy (normally 30 days; 60 days in complex cases); if it is corrected within that period, normal use resumes and no further action is taken. Restraint is a manner of enforcement, not a waiver of rights.
+
+Attribution: the copyright owner uses the account name Ravesky, not a legal name. Copyright attribution does not require an identity-card name; the account name, commit history, and public release records form the chain of evidence for ownership.

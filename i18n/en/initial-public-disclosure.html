@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial Public Disclosure</title>
+<style>
+:root{
+  --doc-bg:#0f1218; --doc-surface:#171b23; --doc-surface-2:#1d222c;
+  --doc-border:#2c3340; --doc-text:#e7ebf2; --doc-text-2:#a3adbd; --doc-text-3:#727d8e;
+  --doc-accent:#6eb3ea; --doc-teal:#4fc2a0; --doc-warn:#e0a34a; --doc-danger:#e06a6a;
+  --doc-sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  --doc-mono:"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--doc-bg);color:var(--doc-text);font-family:var(--doc-sans);font-size:14px;line-height:1.75}
+.wrap{max-width:1040px;margin:0 auto;padding:48px 32px 80px}
+header{border-bottom:1px solid var(--doc-border);padding-bottom:22px;margin-bottom:28px}
+h1{font-size:26px;font-weight:500;margin:0 0 10px;line-height:1.4}
+.meta{color:var(--doc-text-3);font-size:12px}
+.toc{background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:12px;padding:18px 22px;margin-bottom:36px}
+.toc h2{font-size:13px;font-weight:500;margin:0 0 10px;color:var(--doc-text-2)}
+.toc ol{margin:0;padding-left:20px;columns:2;column-gap:36px}
+.toc li{margin:3px 0;font-size:12px;break-inside:avoid}
+.toc a{color:var(--doc-text-2);text-decoration:none}
+.toc a:hover{color:var(--doc-accent)}
+main h2{font-size:19px;font-weight:500;margin:44px 0 16px;padding-top:14px;border-top:1px solid var(--doc-border)}
+main h3{font-size:15px;font-weight:500;margin:28px 0 12px;color:var(--doc-accent)}
+main h4{font-size:14px;font-weight:500;margin:20px 0 10px}
+main p{margin:10px 0}
+main ul,main ol{margin:10px 0;padding-left:24px}
+main li{margin:5px 0}
+blockquote{margin:14px 0;padding:12px 18px;background:var(--doc-surface);border-left:3px solid var(--doc-accent);border-radius:0 8px 8px 0;color:var(--doc-text-2);font-size:13px}
+blockquote p{margin:4px 0}
+code{font-family:var(--doc-mono);font-size:12px;background:var(--doc-surface-2);padding:2px 5px;border-radius:4px;color:var(--doc-teal)}
+pre{background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:10px;padding:16px 18px;overflow-x:auto;margin:14px 0}
+pre code{background:none;padding:0;color:var(--doc-text-2);font-size:12px;line-height:1.6}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:12.5px}
+th,td{border:1px solid var(--doc-border);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--doc-surface-2);color:var(--doc-text);font-weight:500;white-space:nowrap}
+td{color:var(--doc-text-2)}
+tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
+figure{margin:22px 0;padding:18px;background:var(--doc-surface);border:1px solid var(--doc-border);border-radius:12px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{margin-top:12px;text-align:center;color:var(--doc-text-3);font-size:12px}
+hr{border:0;border-top:1px solid var(--doc-border);margin:32px 0}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);color:var(--doc-text-3);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Initial Public Disclosure</h1>
+<div class="meta">v1.9-en · 2026-12-07 · P0 public minimum set · translated from the Chinese original · the Chinese original governs where the two differ</div>
+<p><a href="../../README.md">中文</a> · <strong>English</strong> · <a href="index.html">Public entry</a></p>
+</header>
+<nav class="toc"><h2>Contents</h2><ol><li><a href="#sec-2">1. What this file is, and is not</a></li><li><a href="#sec-3">2. The three-tier opening path</a></li><li><a href="#sec-4">3. What P0 publishes now</a></li><li><a href="#sec-5">4. The nine contract types and field dictionary</a></li><li><a href="#sec-6">5. Contributing, conduct, and security disclosure</a></li><li><a href="#sec-7">6. The opening gates, in plain language</a></li><li><a href="#sec-8">7. Never published</a></li><li><a href="#sec-9">8. Relation to the six-tier plan</a></li><li><a href="#sec-10">9. Conclusion</a></li><li><a href="#sec-11">10. The four files in this public package</a></li><li><a href="#sec-12">Appendix A · Version record</a></li></ol></nav>
+<main>
+<h1 id="sec-1">Initial Public Disclosure</h1>
+<blockquote><p>Version v1.9-en · 2026-12-07 · Status: <strong>P0 public minimum set</strong> (desensitization review passed; open-source arrangements finalized; main site published)</p><p>v1.8 added the hardware probe form factor and figure to the introduction, with a collaboration invitation as the closing; the public package grew to four files, with no change to any boundary.</p><p>v1.9 changed the document license to CC BY 4.0 (attribution is enough; commercial use and adaptation allowed); both licenses permit commercial use; this project currently asserts no patent rights, with any future patent published separately; marks are not covered by any license grant.</p><p>This file only covers "what we are willing to disclose at the start". It is not a product description, a user manual, or a release announcement.</p><p>There are no real keys, real authorization records, real addresses, real node identities, or real topologies here; topic names are used instead of internal labels.</p></blockquote>
+<p>Between local broadband access and the carrier network, we are building network service infrastructure that we can control ourselves: first use probes to make network problems visible, then gradually take on business logic. It is also the infrastructure for peer-to-peer Mesh networking and distributed intelligence — nodes cooperate as peers, inference runs outside, and the edge only performs lightweight sampling.</p>
+<p>What is public now is the common language: the four-domain model (observation / contract / inference / execution), the field structure of the nine message contract types, and the staged path and rules for progressive opening. We do not publish anything that would allow direct networking or bypassing of authorization.</p>
+<p>If you are working on local network autonomy, peer-to-peer networking, edge sampling, or distributed intelligence, you are welcome to discuss by topic and contribute under the rules.</p>
+<p>We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The figure below covers only form and purpose; it gives no interface implementation, keys, authorization records, or real node information.</p>
+<figure><svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Hardware multifunction probe carrier and networking relationship (public illustration)</title>
+<desc>Three lightweight probe forms: wireless, ethernet, and USB NIC probes. As trusted nodes, together with a local language model and a front-end cloud server, they form a self-service, cross-center, multi-node, decentralized distributed network. Form and purpose only; no interface implementation, keys, authorization records, or real node information.</desc>
+<defs>
+<marker id="hwp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Hardware multifunction probe carrier and networking relationship</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Three lightweight forms · form and purpose only; no interface implementation, keys, or real node information</text>
+
+<rect x="40" y="72" width="256" height="150" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<text x="168" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">Wireless probe</text>
+<text x="168" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Lightweight sampling on the wireless side</text>
+<text x="168" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">No need for long, stable uptime</text>
+<text x="168" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Can serve as a passive content source</text>
+<text x="168" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">Form and purpose, not a product model</text>
+
+<rect x="322" y="72" width="256" height="150" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<text x="450" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">Ethernet probe</text>
+<text x="450" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Bypass sampling at the ethernet port</text>
+<text x="450" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Simple to attach</text>
+<text x="450" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Zero impact on the data plane</text>
+<text x="450" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#1E6E55">Form and purpose, not a product model</text>
+
+<rect x="604" y="72" width="256" height="150" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<text x="732" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">USB NIC probe</text>
+<text x="732" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">External NIC form factor</text>
+<text x="732" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Low-cost expansion</text>
+<text x="732" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Sampling-based information source</text>
+<text x="732" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">Form and purpose, not a product model</text>
+
+<line x1="450" y1="222" x2="450" y2="256" stroke="#888780" stroke-width="1.5" marker-end="url(#hwp-arrow)"/>
+
+<rect x="40" y="262" width="820" height="106" rx="11" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="290" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="600" fill="#334155">Multiple trusted nodes · self-service</text>
+<text x="60" y="316" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">Hardware multifunction probe carriers as nodes, with a local language model and a front-end cloud server</text>
+<text x="60" y="342" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">Forming a cross-center, multi-node, decentralized distributed network</text>
+
+<rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">Public illustration: no interface implementation, keys, authorization records, real node identities, or topology.</text>
+
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">The fourth file added to the public package; with the three-tier diagram, both are in the P0 minimum set.</text>
+</svg>
+<figcaption>Figure 2 · Hardware multifunction probe carrier and networking relationship (public illustration)</figcaption></figure>
+<p>The project has taken initial shape: through the hardware multifunction probe carrier, a local LLM, and a front-end cloud server, we have built a self-service and decentralized distributed networking model across multiple trusted nodes. There are many possible business models ahead. If you are interested in distributed Mesh networks, in building cross-center multi-node networks, or in exploring the next steps of distributed intelligence, please get in touch with us!</p>
+<h2 id="sec-2">1. What this file is, and is not</h2>
+<table><thead><tr><th>Is</th><th>Is not</th></tr></thead><tbody>
+<tr><td>A first entry point for peers: what the project does, and what rules it follows for integration</td><td>A replacement for the full specification</td></tr>
+<tr><td>Publicizes the interface and language only, not anything that enables direct networking or bypassing of authorization</td><td>An operational manual that can be followed to connect to a public network</td></tr>
+<tr><td>The P0 public version, past O-01, signed off, and published on the main site</td><td>A claim of enablement or of passed real-board tests</td></tr>
+</tbody></table>
+<h2 id="sec-3">2. The three-tier opening path</h2>
+<figure><svg width="100%" viewBox="0 0 900 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Figure 1 · Three-tier opening path: P0 public minimum set, P1 controlled contributor tier, P2 full opening tier</title>
+<desc>From an internal unpublished state, first pass the O-01 desensitization sweep before publishing P0; pass O-02 contributor agreement and compilation checks before P1; pass O-03 real-board runs, threat modeling, and key custody before P2. Real keys, real authorization records, real node identities and topology, and any enabled-for-external-use status are never published.</desc>
+<defs>
+<marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Figure 1 · Three-tier opening path and gates O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Interface and language first; no entry point or running state. No tier opens before the previous one passes</text>
+
+<rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">Internal state: all documents and scripts are local; repository not published</text>
+<text x="720" y="99" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">Start</text>
+
+<line x1="450" y1="116" x2="450" y2="150" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="119" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="135" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-01: desensitization sweep, not one real value remains</text>
+
+<rect x="40" y="156" width="820" height="112" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<rect x="56" y="170" width="150" height="84" rx="8" fill="#C6E2FA"/>
+<text x="131" y="201" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">P0</text>
+<text x="131" y="222" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Public minimum set</text>
+<text x="131" y="241" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#0C447C">Visible to anyone</text>
+<text x="226" y="184" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">In: positioning, four-domain model, nine contract types and field dictionary, non-sensitive figures, contributing guide, code of conduct, security disclosure, roadmap</text>
+<text x="226" y="210" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#0C447C">Out: authorization implementation, trust and neighbor discovery, routing, key custody, runtime configuration, real topology and node identities</text>
+<text x="226" y="236" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B8A">Purpose: peers can understand and integrate; nothing that enables direct networking</text>
+<text x="226" y="257" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">See 'Initial Public Disclosure' in this package</text>
+
+<line x1="450" y1="268" x2="450" y2="302" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="271" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="287" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-02: agreement signed, skeleton compiles, no unauthorized outbound</text>
+
+<rect x="40" y="308" width="820" height="112" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<rect x="56" y="322" width="150" height="84" rx="8" fill="#C8E9D8"/>
+<text x="131" y="353" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">P1</text>
+<text x="131" y="374" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Controlled contributor tier</text>
+<text x="131" y="393" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B45">Visible after signing</text>
+<text x="226" y="336" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">In: all documents, generator and static gates, skeleton without security modules, test vectors</text>
+<text x="226" y="362" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#145B45">Out: core security modules, real authorization records, real keys, configurations that can reach the public network</text>
+<text x="226" y="388" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#1E6E55">Purpose: people can verify and contribute; the entry point stays back</text>
+
+<line x1="450" y1="420" x2="450" y2="454" stroke="#888780" stroke-width="1.5" marker-end="url(#tlo-arrow)"/>
+<rect x="500" y="423" width="330" height="24" rx="6" fill="#FFFFFF" stroke="#C9D3E0"/>
+<text x="510" y="439" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#334155">O-03: real-board runs complete, threat modeling and key custody settled</text>
+
+<rect x="40" y="460" width="820" height="112" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<rect x="56" y="474" width="150" height="84" rx="8" fill="#F6DDAE"/>
+<text x="131" y="505" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">P2</text>
+<text x="131" y="526" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Full opening tier</text>
+<text x="131" y="545" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7A4E0A">Visible after gates pass</text>
+<text x="226" y="488" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">In: all desensitized documents and all code</text>
+<text x="226" y="514" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#7A4E0A">Including identity issuance, trust evaluation, neighbor discovery, routing, authentication and authorization, task scheduling, inference orchestration</text>
+<text x="226" y="540" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A5A12">Conditions: L4 complete + V-45 / V-48 real-board passed + threat modeling and key custody settled</text>
+<text x="226" y="561" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">A passing run does not authorize release; real values are never published</text>
+
+<rect x="40" y="594" width="820" height="46" rx="9" fill="#FDECEC" stroke="#E39A9A" stroke-width="1.5"/>
+<text x="60" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12.5" font-weight="600" fill="#8A2020">Never published:</text>
+<text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">Real keys · real authorization records · real node identities and topology · any 'enabled for external use' status</text>
+<text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">Six-tier plan unchanged</text>
+
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">Pre-open-source arrangements are finalized; O-01–O-03 are opening gates, each set governs its own scope.</text>
+</svg>
+<figcaption>Figure 1 · Three-tier opening path and the O-01–O-03 gates</figcaption></figure>
+<p>First the interface and the language, not the entry point or the running state. A tier is not opened until the one before it passes; "all public content" does not mean "all secrets".</p>
+<table><thead><tr><th>Tier</th><th>Who can see it</th><th>In one sentence</th></tr></thead><tbody>
+<tr><td><strong>P0 public minimum set</strong></td><td>Everyone</td><td>Gives the common language, to attract peers</td></tr>
+<tr><td><strong>P1 controlled contributor tier</strong></td><td>Those who sign the contributor agreement</td><td>Gives full documents and a skeleton, so people can verify and contribute</td></tr>
+<tr><td><strong>P2 full opening tier</strong></td><td>Everyone</td><td>Gates passed; all desensitized content is released</td></tr>
+</tbody></table>
+<h2 id="sec-4">3. What P0 publishes now</h2>
+<table><thead><tr><th>Category</th><th>Published</th><th>Not published</th></tr></thead><tbody>
+<tr><td>Positioning</td><td>A network service under our own control between local broadband access and the carrier network; first sense problems, then gradually take on business logic</td><td>Any real network location or online node</td></tr>
+<tr><td>Four-domain model</td><td>Observation / contract / inference / execution; M1–M4 forms; DEP-L / S / H tiers</td><td>Which nodes are running, and where</td></tr>
+<tr><td>Contracts</td><td>Fields and enumerations of the nine structured message types</td><td>Real keys, real authorization records, real values</td></tr>
+<tr><td>Field dictionary</td><td>Labels, types, value ranges, the "no free text" rule</td><td>Implementation code that could connect directly</td></tr>
+<tr><td>Figures</td><td>Non-sensitive figures: metric system, four-domain split, heartbeat and messaging, three-tier opening path</td><td>Real topology and addresses</td></tr>
+<tr><td>Governance</td><td>Contributing guide, code of conduct, security disclosure channel, licenses</td><td>Repository entry is written to the settled rules: GitHub main site, other platforms read-only mirrors</td></tr>
+</tbody></table>
+<h2 id="sec-5">4. The nine contract types and field dictionary</h2>
+<p>Only structure and purpose are given below, never real values. All fields are structured; there are no free-text fields.</p>
+<table><thead><tr><th>Contract</th><th>Purpose</th><th>Main fields (structure)</th></tr></thead><tbody>
+<tr><td><code>ProbeSample</code></td><td>One observation reported by a probe</td><td><code>site_id</code>, <code>ts_ms</code>, <code>metric_id</code>, <code>value</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>MeasureTask</code></td><td>A measurement task sent by the backend</td><td><code>task_id</code>, <code>target_id</code>, <code>kind</code>, <code>deadline_ms</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>DomainEnvelope</code></td><td>Envelope for messages between the four domains</td><td><code>src_domain</code>, <code>dst_domain</code>, <code>msg_type</code>, <code>body_ref</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>Heartbeat</code></td><td>Probe liveness and status</td><td><code>site_id</code>, <code>seq</code>, <code>state_ms</code>, <code>status</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>AsyncEnvelope</code></td><td>Bidirectional frame over a single asynchronous connection</td><td><code>stream_id</code>, <code>msg_id</code>, <code>kind</code>, <code>payload_ref</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>SourceWindow</code></td><td>Authorized time window of a source</td><td><code>source_id</code>, <code>window_start_ms</code>, <code>window_end_ms</code>, <code>scope</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>SourceSample</code></td><td>One content summary retrieved from a source</td><td><code>source_id</code>, <code>content_id</code>, <code>ts_ms</code>, <code>status</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>SourceContentMeta</code></td><td>Content metadata</td><td><code>content_id</code>, <code>mime</code>, <code>length</code>, <code>hash</code>, <code>schema_ver</code></td></tr>
+<tr><td><code>AccessGrant</code></td><td>The one access a user authorizes, per occurrence</td><td><code>grant_id</code>, <code>source_id</code>, <code>action</code>, <code>valid_until_ms</code>, <code>revoked</code>, <code>schema_ver</code></td></tr>
+</tbody></table>
+<blockquote><p><code>AccessGrant</code> publishes only the field shape; real authorization records, real keys, and real identities are never published.</p></blockquote>
+<h2 id="sec-6">5. Contributing, conduct, and security disclosure</h2>
+<ul><li><strong>Contributing guide</strong>: The platform and maintenance rights are settled — pull requests on the GitHub main site, reviewed one by one, other platforms are read-only mirrors. Two things are agreed for now: discuss by topic, and do not paste real network values into public material.</li><li><strong>Code of conduct</strong>: Focus on issues, not people; do not use this for unauthorized access; do not publish other people's real node information.</li><li><strong>Security disclosure</strong>: Use the repository's security disclosure entry; this file contains no real email address or contact.</li><li><strong>Licenses settled</strong>: Code is under Apache-2.0 (attribution and NOTICE retention under §4(c)(d)); documents are under CC BY 4.0 (attribution is enough; commercial use, adaptation, and release under other licenses allowed). Both permit commercial use.</li><li><strong>Patents and marks</strong>: This project currently asserts no patent rights; any future patent will be published separately. The GoMeshdo name and marks are not covered by any license grant.</li></ul>
+<h2 id="sec-7">6. The opening gates, in plain language</h2>
+<table><thead><tr><th>Gate</th><th>In plain language</th><th>If it is not passed</th></tr></thead><tbody>
+<tr><td><strong>O-01 minimum set may be published</strong></td><td>Run a sieve over the small package intended for publication: no real keys, authorization records, addresses, or node identities. Only when there are none may it be released; if there is one, hold it back.</td><td>Do not publish; return to internal review</td></tr>
+<tr><td><strong>O-02 contributor tier</strong></td><td>An outsider who wants access to the next tier first states the purpose and agrees to follow the rules; the skeleton given can compile but contains no switch for reaching the internet or authorizing access. Only when both hold are full documents and the skeleton given.</td><td>Keep only P0</td></tr>
+<tr><td><strong>O-03 full opening</strong></td><td>Core code is released only after real-board runs are complete, threats have been thought through, key management is settled, and key acceptance has genuinely passed. Passing a run does not equal authorization; real values are never published.</td><td>Core modules stay in P2</td></tr>
+</tbody></table>
+<p>O-01–O-03 are <strong>opening gates</strong>: they govern which tier can be disclosed now. The pre-open-source arrangements are settled: platform, licenses, L0 timing, scope of hardware files, maintenance and release rights all have conclusions. Internal labels are not used for them here.</p>
+<h2 id="sec-8">7. Never published</h2>
+<ul><li>Real <code>AccessGrant</code> authorization records, real keys, any "enabled for external use" status.</li><li>Real node identities, real topology, real addresses.</li><li>Any statement that turns "capability verification" into "formally enabled", and any claim of a passed V item.</li><li>The upstream wording on N / A probes regarding "no default route / zero public inbound": what is published is a copy, not a license to change it.</li></ul>
+<h2 id="sec-9">8. Relation to the six-tier plan</h2>
+<table><thead><tr><th>Tier</th><th>How P0 handles it</th></tr></thead><tbody>
+<tr><td>L0 documents first</td><td>P0 publishes only this small package; full documents stay in P1</td></tr>
+<tr><td>L1 contracts and fields</td><td>P0 publishes field shapes, not real values</td></tr>
+<tr><td>L2 toolchain</td><td>Stays in P1</td></tr>
+<tr><td>L3 reference implementation skeleton</td><td>Stays in P1; security modules stay in P2</td></tr>
+<tr><td>L4 real-board bench data</td><td>Only desensitized results; raw records handled after O-03</td></tr>
+<tr><td>L5 running services</td><td>Stays in P2; real values never published</td></tr>
+</tbody></table>
+<h2 id="sec-10">9. Conclusion</h2>
+<ol><li>P0 gives peers only the language needed to integrate, not anything that enables direct networking or bypassing of authorization.</li><li>The three tiers open step by step from O-01 → O-02 → O-03; a tier is not opened until the one before it passes.</li><li>Real keys, authorization records, node identities and topology, and any "enabled for external use" status are never published at any tier.</li><li>This file is the <strong>P0 public version</strong>; O-01 review has passed and sign-off is complete, the main site is published, and the Gitee mirror awaits synchronization.</li></ol>
+<h2 id="sec-11">10. The four files in this public package</h2>
+<p>Only the four files below are linked here; all are P0 minimum set. No full specification, review material, or real value is linked.</p>
+<table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody>
+<tr><td><a href="initial-public-disclosure.html">initial-public-disclosure.html</a></td><td>This page, the web version of the disclosure</td></tr>
+<tr><td><a href="initial-public-disclosure.md">initial-public-disclosure.md</a></td><td>The same disclosure as a source file, for review and citation</td></tr>
+<tr><td><a href="fig-three-layer-open.svg">fig-three-layer-open.svg</a></td><td>Three-tier opening path and the O-01–O-03 gate diagram</td></tr>
+<tr><td><a href="fig-probe-hardware-public.svg">fig-probe-hardware-public.svg</a></td><td>Hardware multifunction probe carrier and networking relationship (public illustration)</td></tr>
+</tbody></table>
+<p>The public entry is <code>index.html</code>, which likewise links only these four files; the desensitization review is closed and the open-source arrangements are finalized.</p>
+<h2 id="sec-12">Appendix A · Version record</h2>
+<table><thead><tr><th>Version</th><th>Date</th><th>Content</th></tr></thead><tbody>
+<tr><td>v1.0</td><td>2026-12-06</td><td>First draft: P0 public minimum set, field shapes of nine contracts, three-tier diagram, plain-language O-01–O-03, never-published list</td></tr>
+<tr><td>v1.1</td><td>2026-12-06</td><td>Added three files to §10 package: this page links only P0 MD / HTML / SVG; no specification, ruling, or boundary changed</td></tr>
+<tr><td>v1.2</td><td>2026-12-06</td><td>Synced settled platform / license / release rights: GitHub main site + read-only mirrors, licenses settled, single publisher with per-PR review; no specification or conclusion changed</td></tr>
+<tr><td>v1.3</td><td>2026-12-06</td><td>Added project introduction (positioning / four domains / contracts / invitation), word-for-word consistent with the entry page; no specification or boundary changed</td></tr>
+<tr><td>v1.4</td><td>2026-12-06</td><td>Simplified numbering on the public surface: bare numbers in text replaced by topic names; no specification, ruling, or boundary changed</td></tr>
+<tr><td>v1.5</td><td>2026-12-06</td><td>Synced two settled open-source arrangements; package still links three files, no boundary changed</td></tr>
+<tr><td>v1.6</td><td>2026-12-06</td><td>Removed all S labels from the public surface, replaced by topic names; package still links three files, no boundary changed</td></tr>
+<tr><td>v1.7</td><td>2026-12-06</td><td>Public surface keeps only the label families actually used; each section explains itself; package still links three files, no boundary changed</td></tr>
+<tr><td>v1.8</td><td>2026-12-06</td><td>Introduction added hardware probe form factor and figure, with a collaboration invitation as closing; package grew to four files; no model / price / internal label / real value</td></tr>
+<tr><td>v1.9-en</td><td>2026-12-07</td><td>English translation of the Chinese original; same content and boundaries; the Chinese original governs where the two differ</td></tr>
+</tbody></table>
+</main>
+<footer>Initial Public Disclosure v1.9-en · Generated from the Markdown source; MD and HTML carry the same content</footer>
+</div>
+</body>
+</html>

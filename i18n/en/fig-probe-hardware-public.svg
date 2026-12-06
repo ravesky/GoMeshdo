@@ -1,0 +1,43 @@
+<svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Hardware multifunction probe carrier and networking relationship (public illustration)</title>
+<desc>Three lightweight probe forms: wireless, ethernet, and USB NIC probes. As trusted nodes, together with a local language model and a front-end cloud server, they form a self-service, cross-center, multi-node, decentralized distributed network. Form and purpose only; no interface implementation, keys, authorization records, or real node information.</desc>
+<defs>
+<marker id="hwp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Hardware multifunction probe carrier and networking relationship</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Three lightweight forms · form and purpose only; no interface implementation, keys, or real node information</text>
+
+<rect x="40" y="72" width="256" height="150" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<text x="168" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">Wireless probe</text>
+<text x="168" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Lightweight sampling on the wireless side</text>
+<text x="168" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">No need for long, stable uptime</text>
+<text x="168" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#0C447C">Can serve as a passive content source</text>
+<text x="168" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#145B8A">Form and purpose, not a product model</text>
+
+<rect x="322" y="72" width="256" height="150" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<text x="450" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#145B45">Ethernet probe</text>
+<text x="450" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Bypass sampling at the ethernet port</text>
+<text x="450" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Simple to attach</text>
+<text x="450" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#145B45">Zero impact on the data plane</text>
+<text x="450" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#1E6E55">Form and purpose, not a product model</text>
+
+<rect x="604" y="72" width="256" height="150" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<text x="732" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#7A4E0A">USB NIC probe</text>
+<text x="732" y="131" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">External NIC form factor</text>
+<text x="732" y="153" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Low-cost expansion</text>
+<text x="732" y="175" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#7A4E0A">Sampling-based information source</text>
+<text x="732" y="205" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A5A12">Form and purpose, not a product model</text>
+
+<line x1="450" y1="222" x2="450" y2="256" stroke="#888780" stroke-width="1.5" marker-end="url(#hwp-arrow)"/>
+
+<rect x="40" y="262" width="820" height="106" rx="11" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
+<text x="60" y="290" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="600" fill="#334155">Multiple trusted nodes · self-service</text>
+<text x="60" y="316" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">Hardware multifunction probe carriers as nodes, with a local language model and a front-end cloud server</text>
+<text x="60" y="342" font-family="var(--doc-sans, sans-serif)" font-size="12.5" fill="#334155">Forming a cross-center, multi-node, decentralized distributed network</text>
+
+<rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">Public illustration: no interface implementation, keys, authorization records, real node identities, or topology.</text>
+
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">The fourth file added to the public package; with the three-tier diagram, both are in the P0 minimum set.</text>
+</svg>
