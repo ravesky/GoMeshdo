@@ -5,8 +5,9 @@
 <marker id="hwp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
 </defs>
 
-<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">硬件多功能探针载体与组网关系</text>
-<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">三种轻量形态 · 只讲形态与用途，不给出接口实现、密钥与真实节点信息</text>
+<rect data-canvas="light" x="0" y="0" width="900" height="452" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="#1e2430">硬件多功能探针载体与组网关系</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#55606f">三种轻量形态 · 只讲形态与用途，不给出接口实现、密钥与真实节点信息</text>
 
 <rect x="40" y="72" width="256" height="150" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
 <text x="168" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">无线探针</text>
@@ -39,5 +40,5 @@
 <rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
 <text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">本图为公开示意：不含接口实现、密钥、放行记录、真实节点身份与拓扑。</text>
 
-<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">公开包新增的第四件文件；与三层开放路线图同属 P0 最小集。</text>
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">公开 P0 最小集配图；与三层开放路线图、探针形态图同属公开包。</text>
 </svg>

@@ -8,7 +8,9 @@ What is public now is the common language: the four-domain model (observation / 
 
 If you are working on local network autonomy, peer-to-peer networking, edge sampling, or distributed intelligence, you are welcome to discuss by topic and contribute under the rules.
 
-We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The figure below covers only form and purpose; it gives no interface implementation, keys, authorization records, or real node information.
+We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The two figures below cover only the form factors and the networking relationship; they give no interface implementation, keys, authorization records, or real node information.
+
+![Three probe hardware form factors (public illustration)](fig-probe-form-factor.svg)
 
 ![Hardware multifunction probe carrier and networking relationship (public illustration)](fig-probe-hardware-public.svg)
 
@@ -27,7 +29,8 @@ The public package (at the repository root) contains:
 | `initial-public-disclosure.html` | Web version of the disclosure |
 | `initial-public-disclosure.md` | Same source in Markdown, for review and citation |
 | `fig-three-layer-open.svg` | Three-tier opening path and gate diagram |
-| `fig-probe-hardware-public.svg` | Hardware multifunction probe carrier and networking relationship (public illustration) |
+| `fig-probe-hardware-public.svg` | Networking: how the three forms become trusted nodes in a multi-node network (public illustration) |
+| `fig-probe-form-factor.svg` | Probe form factors themselves: wireless / ethernet / USB NIC hardware forms (public illustration) |
 
 First the interface and the language, not the entry point or the running state. A tier is not opened until the one before it passes; "all public content" does not mean "all secrets".
 

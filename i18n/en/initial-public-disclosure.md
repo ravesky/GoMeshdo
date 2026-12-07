@@ -1,8 +1,9 @@
 # Initial Public Disclosure
 
-> Version v1.9-en · 2026-12-07 · Status: **P0 public minimum set** (desensitization review passed; open-source arrangements finalized; main site published)
+> Version v2.0-en · 2026-12-07 · Status: **P0 public minimum set** (desensitization review passed; open-source arrangements finalized; main site published)
 > v1.8 added the hardware probe form factor and figure to the introduction, with a collaboration invitation as the closing; the public package grew to four files, with no change to any boundary.
 > v1.9 changed the document license to CC BY 4.0 (attribution is enough; commercial use and adaptation allowed); both licenses permit commercial use; this project currently asserts no patent rights, with any future patent published separately; marks are not covered by any license grant.
+> v2.0 added a figure of the probe form factors themselves, separate from the networking figure; the public package grew to five files, with no change to any boundary.
 > This file only covers "what we are willing to disclose at the start". It is not a product description, a user manual, or a release announcement.
 > There are no real keys, real authorization records, real addresses, real node identities, or real topologies here; topic names are used instead of internal labels.
 
@@ -12,7 +13,7 @@ What is public now is the common language: the four-domain model (observation / 
 
 If you are working on local network autonomy, peer-to-peer networking, edge sampling, or distributed intelligence, you are welcome to discuss by topic and contribute under the rules.
 
-We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The figure below covers only form and purpose; it gives no interface implementation, keys, authorization records, or real node information.
+We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The two figures below cover only the form factors and the networking relationship; they give no interface implementation, keys, authorization records, or real node information.
 
 <!--FIG:hardware-->
 
@@ -110,18 +111,19 @@ O-01–O-03 are **opening gates**: they govern which tier can be disclosed now. 
 3. Real keys, authorization records, node identities and topology, and any "enabled for external use" status are never published at any tier.
 4. This file is the **P0 public version**; O-01 review has passed and sign-off is complete, the main site is published, and the Gitee mirror awaits synchronization.
 
-## 10. The four files in this public package
+## 10. The five files in this public package
 
-Only the four files below are linked here; all are P0 minimum set. No full specification, review material, or real value is linked.
+Only the five files below are linked here; all are P0 minimum set. No full specification, review material, or real value is linked.
 
 | File | Purpose |
 |---|---|
 | [initial-public-disclosure.html](initial-public-disclosure.html) | This page, the web version of the disclosure |
 | [initial-public-disclosure.md](initial-public-disclosure.md) | The same disclosure as a source file, for review and citation |
 | [fig-three-layer-open.svg](fig-three-layer-open.svg) | Three-tier opening path and the O-01–O-03 gate diagram |
-| [fig-probe-hardware-public.svg](fig-probe-hardware-public.svg) | Hardware multifunction probe carrier and networking relationship (public illustration) |
+| [fig-probe-hardware-public.svg](fig-probe-hardware-public.svg) | Networking: how the three forms become trusted nodes in a multi-node network (public illustration) |
+| [fig-probe-form-factor.svg](fig-probe-form-factor.svg) | Probe form factors themselves: wireless / ethernet / USB NIC hardware forms (public illustration) |
 
-The public entry is `index.html`, which likewise links only these four files; the desensitization review is closed and the open-source arrangements are finalized.
+The public entry is `index.html`, which likewise links only these five files; the desensitization review is closed and the open-source arrangements are finalized.
 
 ## Appendix A · Version record
 
@@ -137,3 +139,4 @@ The public entry is `index.html`, which likewise links only these four files; th
 | v1.7 | 2026-12-06 | Public surface keeps only the label families actually used; each section explains itself; package still links three files, no boundary changed |
 | v1.8 | 2026-12-06 | Introduction added hardware probe form factor and figure, with a collaboration invitation as closing; package grew to four files; no model / price / internal label / real value |
 | v1.9-en | 2026-12-07 | English translation of the Chinese original; same content and boundaries; the Chinese original governs where the two differ |
+| v2.0-en | 2026-12-07 | Added a figure of the probe form factors themselves, separate from the networking figure; package grew to five files; no specification, ruling, or boundary changed |

@@ -5,8 +5,9 @@
 <marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
 </defs>
 
-<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">图 1 · 三层开放路线与门禁 O-01–O-03</text>
-<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">先给接口与语言，不给入口与运行态；上一级不过，不放下一级</text>
+<rect data-canvas="light" x="0" y="0" width="900" height="680" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="#1e2430">图 1 · 三层开放路线与门禁 O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#55606f">先给接口与语言，不给入口与运行态；上一级不过，不放下一级</text>
 
 <rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
 <text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">内部状态：全部文档与脚本都在本机，仓库未发布</text>
@@ -58,5 +59,5 @@
 <text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">真实密钥 · 真实放行记录 · 真实节点身份与拓扑 · 任何「已对外启用」状态</text>
 <text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">六级计划不变</text>
 
-<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">开源前的安排已全部定稿；O-01–O-03 是开放门禁，两套安排各管各的。</text>
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">开源前的安排已全部定稿；O-01–O-03 是开放门禁，两套安排各管各的。</text>
 </svg>

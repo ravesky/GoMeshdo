@@ -1,0 +1,56 @@
+<svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Three probe hardware form factors themselves (public illustration)</title>
+<desc>The hardware form of three lightweight probes: a wireless probe as a small box with an antenna, an ethernet probe as a small bypass unit at the ethernet port, and a USB NIC probe as an external carrier. This illustration shows form only, with no model, price, internal label, interface implementation, keys, authorization records, or real node information.</desc>
+<defs>
+<marker id="pff-arrow-en" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<rect data-canvas="light" x="0" y="0" width="900" height="452" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="sans-serif" font-size="17" font-weight="500" fill="#1e2430">Three probe hardware form factors</text>
+<text x="40" y="50" font-family="sans-serif" font-size="11" fill="#55606f">Form only: box, antenna, port, external carrier; no model, price, internal label, or interface implementation</text>
+
+<rect x="40" y="72" width="256" height="250" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<text x="168" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#0C447C">Wireless probe</text>
+<rect x="112" y="126" width="112" height="62" rx="9" fill="#FFFFFF" stroke="#0C447C" stroke-width="2"/>
+<line x1="168" y1="126" x2="168" y2="94" stroke="#0C447C" stroke-width="2"/>
+<circle cx="168" cy="92" r="4" fill="#0C447C"/>
+<circle cx="132" cy="158" r="4" fill="#0C447C"/>
+<circle cx="204" cy="158" r="4" fill="#0C447C"/>
+<line x1="112" y1="205" x2="224" y2="205" stroke="#85B7EB" stroke-width="1"/>
+<text x="168" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0C447C">Small box with antenna</text>
+<text x="168" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0C447C">Lightweight sampling on the wireless side</text>
+<text x="168" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#145B8A">Form illustration, not a product model</text>
+<text x="168" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#145B8A">No size, price, or internal label</text>
+
+<rect x="322" y="72" width="256" height="250" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<text x="450" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#145B45">Ethernet probe</text>
+<line x1="368" y1="158" x2="532" y2="158" stroke="#7FC8AC" stroke-width="3"/>
+<rect x="410" y="130" width="80" height="56" rx="8" fill="#FFFFFF" stroke="#145B45" stroke-width="2"/>
+<rect x="396" y="146" width="16" height="24" rx="2" fill="#CDEBD9" stroke="#145B45" stroke-width="1.5"/>
+<rect x="488" y="146" width="16" height="24" rx="2" fill="#CDEBD9" stroke="#145B45" stroke-width="1.5"/>
+<circle cx="430" cy="158" r="3" fill="#145B45"/>
+<circle cx="450" cy="158" r="3" fill="#145B45"/>
+<line x1="394" y1="205" x2="506" y2="205" stroke="#7FC8AC" stroke-width="1"/>
+<text x="450" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#145B45">Small bypass unit at the port</text>
+<text x="450" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#145B45">Zero impact on the data plane</text>
+<text x="450" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E6E55">Form illustration, not a product model</text>
+<text x="450" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E6E55">No size, price, or internal label</text>
+
+<rect x="604" y="72" width="256" height="250" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<text x="732" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#7A4E0A">USB NIC probe</text>
+<rect x="646" y="146" width="40" height="24" rx="3" fill="#E8D9B4" stroke="#7A4E0A" stroke-width="2"/>
+<rect x="680" y="132" width="104" height="52" rx="8" fill="#FFFFFF" stroke="#7A4E0A" stroke-width="2"/>
+<line x1="698" y1="158" x2="766" y2="158" stroke="#E0B96A" stroke-width="2"/>
+<circle cx="704" cy="158" r="3" fill="#7A4E0A"/>
+<line x1="646" y1="205" x2="784" y2="205" stroke="#E0B96A" stroke-width="1"/>
+<text x="732" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#7A4E0A">External NIC carrier</text>
+<text x="732" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#7A4E0A">Low-cost expansion</text>
+<text x="732" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A5A12">Form illustration, not a product model</text>
+<text x="732" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A5A12">No size, price, or internal label</text>
+
+<rect x="40" y="340" width="820" height="62" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="60" y="367" font-family="sans-serif" font-size="12" fill="#475569">This figure shows the hardware form factors themselves. The separate networking figure shows how the three forms become trusted nodes in a multi-node network.</text>
+<text x="60" y="389" font-family="sans-serif" font-size="12" fill="#475569">Neither figure includes interface implementation, keys, authorization records, real node identities, or topology.</text>
+
+<text x="40" y="430" font-family="sans-serif" font-size="11" fill="#7a8596">Public P0 minimum-set figure; together with the three-tier path and networking figures.</text>
+</svg>

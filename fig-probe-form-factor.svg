@@ -1,0 +1,56 @@
+<svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>三种探针硬件形态本身（公开示意图）</title>
+<desc>三种轻量探针的硬件形态：无线探针为小型盒体带天线，网线探针为网线口旁路小块，USB 网卡探针为外挂网卡载体。本图只画形态本身，不给出型号、价格、内部编号、接口实现、密钥、放行记录与真实节点信息。</desc>
+<defs>
+<marker id="pff-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
+</defs>
+
+<rect data-canvas="light" x="0" y="0" width="900" height="452" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="sans-serif" font-size="17" font-weight="500" fill="#1e2430">三种探针硬件形态本身</text>
+<text x="40" y="50" font-family="sans-serif" font-size="11" fill="#55606f">只画形态本身：盒体、天线、网口、外挂载体；不给出型号、价格、内部编号与接口实现</text>
+
+<rect x="40" y="72" width="256" height="250" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
+<text x="168" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#0C447C">无线探针</text>
+<rect x="112" y="126" width="112" height="62" rx="9" fill="#FFFFFF" stroke="#0C447C" stroke-width="2"/>
+<line x1="168" y1="126" x2="168" y2="94" stroke="#0C447C" stroke-width="2"/>
+<circle cx="168" cy="92" r="4" fill="#0C447C"/>
+<circle cx="132" cy="158" r="4" fill="#0C447C"/>
+<circle cx="204" cy="158" r="4" fill="#0C447C"/>
+<line x1="112" y1="205" x2="224" y2="205" stroke="#85B7EB" stroke-width="1"/>
+<text x="168" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0C447C">小型盒体 + 天线</text>
+<text x="168" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#0C447C">无线侧轻量采样</text>
+<text x="168" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#145B8A">形态示意，非产品型号</text>
+<text x="168" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#145B8A">无尺寸 / 价格 / 内部编号</text>
+
+<rect x="322" y="72" width="256" height="250" rx="11" fill="#E8F5EF" stroke="#7FC8AC" stroke-width="1.5"/>
+<text x="450" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#145B45">网线探针</text>
+<line x1="368" y1="158" x2="532" y2="158" stroke="#7FC8AC" stroke-width="3"/>
+<rect x="410" y="130" width="80" height="56" rx="8" fill="#FFFFFF" stroke="#145B45" stroke-width="2"/>
+<rect x="396" y="146" width="16" height="24" rx="2" fill="#CDEBD9" stroke="#145B45" stroke-width="1.5"/>
+<rect x="488" y="146" width="16" height="24" rx="2" fill="#CDEBD9" stroke="#145B45" stroke-width="1.5"/>
+<circle cx="430" cy="158" r="3" fill="#145B45"/>
+<circle cx="450" cy="158" r="3" fill="#145B45"/>
+<line x1="394" y1="205" x2="506" y2="205" stroke="#7FC8AC" stroke-width="1"/>
+<text x="450" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#145B45">网线口旁路小块</text>
+<text x="450" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#145B45">数据面零影响</text>
+<text x="450" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E6E55">形态示意，非产品型号</text>
+<text x="450" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1E6E55">无尺寸 / 价格 / 内部编号</text>
+
+<rect x="604" y="72" width="256" height="250" rx="11" fill="#FFF4DE" stroke="#E0B96A" stroke-width="1.5"/>
+<text x="732" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#7A4E0A">USB 网卡探针</text>
+<rect x="646" y="146" width="40" height="24" rx="3" fill="#E8D9B4" stroke="#7A4E0A" stroke-width="2"/>
+<rect x="680" y="132" width="104" height="52" rx="8" fill="#FFFFFF" stroke="#7A4E0A" stroke-width="2"/>
+<line x1="698" y1="158" x2="766" y2="158" stroke="#E0B96A" stroke-width="2"/>
+<circle cx="704" cy="158" r="3" fill="#7A4E0A"/>
+<line x1="646" y1="205" x2="784" y2="205" stroke="#E0B96A" stroke-width="1"/>
+<text x="732" y="228" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#7A4E0A">外挂网卡载体</text>
+<text x="732" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#7A4E0A">低成本扩展</text>
+<text x="732" y="278" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A5A12">形态示意，非产品型号</text>
+<text x="732" y="303" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#8A5A12">无尺寸 / 价格 / 内部编号</text>
+
+<rect x="40" y="340" width="820" height="62" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
+<text x="60" y="367" font-family="sans-serif" font-size="12" fill="#475569">本图只画探针硬件形态本身；另一张「组网关系」图讲三种形态如何组成可信节点与多节点网络。</text>
+<text x="60" y="389" font-family="sans-serif" font-size="12" fill="#475569">两图都不含接口实现、密钥、放行记录、真实节点身份与拓扑。</text>
+
+<text x="40" y="430" font-family="sans-serif" font-size="11" fill="#7a8596">公开 P0 最小集配图；与三层开放路线图、组网关系图同属公开包。</text>
+</svg>

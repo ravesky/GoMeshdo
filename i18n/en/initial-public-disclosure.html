@@ -51,17 +51,17 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <div class="wrap">
 <header>
 <h1>Initial Public Disclosure</h1>
-<div class="meta">v1.9-en · 2026-12-07 · P0 public minimum set · translated from the Chinese original · the Chinese original governs where the two differ</div>
+<div class="meta">v2.0-en · 2026-12-07 · P0 public minimum set · translated from the Chinese original · the Chinese original governs where the two differ</div>
 <p><a href="../../README.md">中文</a> · <strong>English</strong> · <a href="index.html">Public entry</a></p>
 </header>
-<nav class="toc"><h2>Contents</h2><ol><li><a href="#sec-2">1. What this file is, and is not</a></li><li><a href="#sec-3">2. The three-tier opening path</a></li><li><a href="#sec-4">3. What P0 publishes now</a></li><li><a href="#sec-5">4. The nine contract types and field dictionary</a></li><li><a href="#sec-6">5. Contributing, conduct, and security disclosure</a></li><li><a href="#sec-7">6. The opening gates, in plain language</a></li><li><a href="#sec-8">7. Never published</a></li><li><a href="#sec-9">8. Relation to the six-tier plan</a></li><li><a href="#sec-10">9. Conclusion</a></li><li><a href="#sec-11">10. The four files in this public package</a></li><li><a href="#sec-12">Appendix A · Version record</a></li></ol></nav>
+<nav class="toc"><h2>Contents</h2><ol><li><a href="#sec-2">1. What this file is, and is not</a></li><li><a href="#sec-3">2. The three-tier opening path</a></li><li><a href="#sec-4">3. What P0 publishes now</a></li><li><a href="#sec-5">4. The nine contract types and field dictionary</a></li><li><a href="#sec-6">5. Contributing, conduct, and security disclosure</a></li><li><a href="#sec-7">6. The opening gates, in plain language</a></li><li><a href="#sec-8">7. Never published</a></li><li><a href="#sec-9">8. Relation to the six-tier plan</a></li><li><a href="#sec-10">9. Conclusion</a></li><li><a href="#sec-11">10. The five files in this public package</a></li><li><a href="#sec-12">Appendix A · Version record</a></li></ol></nav>
 <main>
 <h1 id="sec-1">Initial Public Disclosure</h1>
-<blockquote><p>Version v1.9-en · 2026-12-07 · Status: <strong>P0 public minimum set</strong> (desensitization review passed; open-source arrangements finalized; main site published)</p><p>v1.8 added the hardware probe form factor and figure to the introduction, with a collaboration invitation as the closing; the public package grew to four files, with no change to any boundary.</p><p>v1.9 changed the document license to CC BY 4.0 (attribution is enough; commercial use and adaptation allowed); both licenses permit commercial use; this project currently asserts no patent rights, with any future patent published separately; marks are not covered by any license grant.</p><p>This file only covers "what we are willing to disclose at the start". It is not a product description, a user manual, or a release announcement.</p><p>There are no real keys, real authorization records, real addresses, real node identities, or real topologies here; topic names are used instead of internal labels.</p></blockquote>
+<blockquote><p>Version v2.0-en · 2026-12-07 · Status: <strong>P0 public minimum set</strong> (desensitization review passed; open-source arrangements finalized; main site published)</p><p>v1.8 added the hardware probe form factor and figure to the introduction, with a collaboration invitation as the closing; the public package grew to four files, with no change to any boundary.</p><p>v1.9 changed the document license to CC BY 4.0 (attribution is enough; commercial use and adaptation allowed); both licenses permit commercial use; this project currently asserts no patent rights, with any future patent published separately; marks are not covered by any license grant.</p><p>v2.0 added a figure of the probe form factors themselves, separate from the networking figure; the public package grew to five files, with no change to any boundary.</p><p>This file only covers "what we are willing to disclose at the start". It is not a product description, a user manual, or a release announcement.</p><p>There are no real keys, real authorization records, real addresses, real node identities, or real topologies here; topic names are used instead of internal labels.</p></blockquote>
 <p>Between local broadband access and the carrier network, we are building network service infrastructure that we can control ourselves: first use probes to make network problems visible, then gradually take on business logic. It is also the infrastructure for peer-to-peer Mesh networking and distributed intelligence — nodes cooperate as peers, inference runs outside, and the edge only performs lightweight sampling.</p>
 <p>What is public now is the common language: the four-domain model (observation / contract / inference / execution), the field structure of the nine message contract types, and the staged path and rules for progressive opening. We do not publish anything that would allow direct networking or bypassing of authorization.</p>
 <p>If you are working on local network autonomy, peer-to-peer networking, edge sampling, or distributed intelligence, you are welcome to discuss by topic and contribute under the rules.</p>
-<p>We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The figure below covers only form and purpose; it gives no interface implementation, keys, authorization records, or real node information.</p>
+<p>We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The two figures below cover only the form factors and the networking relationship; they give no interface implementation, keys, authorization records, or real node information.</p>
 <figure><svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>Hardware multifunction probe carrier and networking relationship (public illustration)</title>
 <desc>Three lightweight probe forms: wireless, ethernet, and USB NIC probes. As trusted nodes, together with a local language model and a front-end cloud server, they form a self-service, cross-center, multi-node, decentralized distributed network. Form and purpose only; no interface implementation, keys, authorization records, or real node information.</desc>
@@ -69,8 +69,9 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <marker id="hwp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
 </defs>
 
-<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Hardware multifunction probe carrier and networking relationship</text>
-<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Three lightweight forms · form and purpose only; no interface implementation, keys, or real node information</text>
+<rect data-canvas="light" x="0" y="0" width="900" height="452" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="#1e2430">Hardware multifunction probe carrier and networking relationship</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#55606f">Three lightweight forms · form and purpose only; no interface implementation, keys, or real node information</text>
 
 <rect x="40" y="72" width="256" height="150" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
 <text x="168" y="104" text-anchor="middle" font-family="var(--doc-sans, sans-serif)" font-size="15" font-weight="600" fill="#0C447C">Wireless probe</text>
@@ -103,7 +104,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
 <text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">Public illustration: no interface implementation, keys, authorization records, real node identities, or topology.</text>
 
-<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">The fourth file added to the public package; with the three-tier diagram, both are in the P0 minimum set.</text>
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">The fourth file added to the public package; with the three-tier diagram, both are in the P0 minimum set.</text>
 </svg>
 <figcaption>Figure 2 · Hardware multifunction probe carrier and networking relationship (public illustration)</figcaption></figure>
 <p>The project has taken initial shape: through the hardware multifunction probe carrier, a local LLM, and a front-end cloud server, we have built a self-service and decentralized distributed networking model across multiple trusted nodes. There are many possible business models ahead. If you are interested in distributed Mesh networks, in building cross-center multi-node networks, or in exploring the next steps of distributed intelligence, please get in touch with us!</p>
@@ -121,8 +122,9 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <marker id="tlo-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888780"/></marker>
 </defs>
 
-<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="var(--doc-text, #1e2430)">Figure 1 · Three-tier opening path and gates O-01–O-03</text>
-<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-2, #55606f)">Interface and language first; no entry point or running state. No tier opens before the previous one passes</text>
+<rect data-canvas="light" x="0" y="0" width="900" height="680" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="var(--doc-sans, sans-serif)" font-size="17" font-weight="500" fill="#1e2430">Figure 1 · Three-tier opening path and gates O-01–O-03</text>
+<text x="40" y="50" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#55606f">Interface and language first; no entry point or running state. No tier opens before the previous one passes</text>
 
 <rect x="40" y="72" width="820" height="44" rx="9" fill="#EEF1F5" stroke="#9AA6B6" stroke-width="1.5"/>
 <text x="60" y="99" font-family="var(--doc-sans, sans-serif)" font-size="13" font-weight="500" fill="#334155">Internal state: all documents and scripts are local; repository not published</text>
@@ -174,7 +176,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <text x="140" y="622" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#8A2020">Real keys · real authorization records · real node identities and topology · any 'enabled for external use' status</text>
 <text x="700" y="622" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#8A2020">Six-tier plan unchanged</text>
 
-<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="var(--doc-text-3, #7a8596)">Pre-open-source arrangements are finalized; O-01–O-03 are opening gates, each set governs its own scope.</text>
+<text x="40" y="664" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">Pre-open-source arrangements are finalized; O-01–O-03 are opening gates, each set governs its own scope.</text>
 </svg>
 <figcaption>Figure 1 · Three-tier opening path and the O-01–O-03 gates</figcaption></figure>
 <p>First the interface and the language, not the entry point or the running state. A tier is not opened until the one before it passes; "all public content" does not mean "all secrets".</p>
@@ -228,15 +230,16 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 </tbody></table>
 <h2 id="sec-10">9. Conclusion</h2>
 <ol><li>P0 gives peers only the language needed to integrate, not anything that enables direct networking or bypassing of authorization.</li><li>The three tiers open step by step from O-01 → O-02 → O-03; a tier is not opened until the one before it passes.</li><li>Real keys, authorization records, node identities and topology, and any "enabled for external use" status are never published at any tier.</li><li>This file is the <strong>P0 public version</strong>; O-01 review has passed and sign-off is complete, the main site is published, and the Gitee mirror awaits synchronization.</li></ol>
-<h2 id="sec-11">10. The four files in this public package</h2>
-<p>Only the four files below are linked here; all are P0 minimum set. No full specification, review material, or real value is linked.</p>
+<h2 id="sec-11">10. The five files in this public package</h2>
+<p>Only the five files below are linked here; all are P0 minimum set. No full specification, review material, or real value is linked.</p>
 <table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody>
 <tr><td><a href="initial-public-disclosure.html">initial-public-disclosure.html</a></td><td>This page, the web version of the disclosure</td></tr>
 <tr><td><a href="initial-public-disclosure.md">initial-public-disclosure.md</a></td><td>The same disclosure as a source file, for review and citation</td></tr>
 <tr><td><a href="fig-three-layer-open.svg">fig-three-layer-open.svg</a></td><td>Three-tier opening path and the O-01–O-03 gate diagram</td></tr>
-<tr><td><a href="fig-probe-hardware-public.svg">fig-probe-hardware-public.svg</a></td><td>Hardware multifunction probe carrier and networking relationship (public illustration)</td></tr>
+<tr><td><a href="fig-probe-hardware-public.svg">fig-probe-hardware-public.svg</a></td><td>Networking: how the three forms become trusted nodes in a multi-node network (public illustration)</td></tr>
+<tr><td><a href="fig-probe-form-factor.svg">fig-probe-form-factor.svg</a></td><td>Probe form factors themselves: wireless / ethernet / USB NIC hardware forms (public illustration)</td></tr>
 </tbody></table>
-<p>The public entry is <code>index.html</code>, which likewise links only these four files; the desensitization review is closed and the open-source arrangements are finalized.</p>
+<p>The public entry is <code>index.html</code>, which likewise links only these five files; the desensitization review is closed and the open-source arrangements are finalized.</p>
 <h2 id="sec-12">Appendix A · Version record</h2>
 <table><thead><tr><th>Version</th><th>Date</th><th>Content</th></tr></thead><tbody>
 <tr><td>v1.0</td><td>2026-12-06</td><td>First draft: P0 public minimum set, field shapes of nine contracts, three-tier diagram, plain-language O-01–O-03, never-published list</td></tr>
@@ -249,9 +252,10 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <tr><td>v1.7</td><td>2026-12-06</td><td>Public surface keeps only the label families actually used; each section explains itself; package still links three files, no boundary changed</td></tr>
 <tr><td>v1.8</td><td>2026-12-06</td><td>Introduction added hardware probe form factor and figure, with a collaboration invitation as closing; package grew to four files; no model / price / internal label / real value</td></tr>
 <tr><td>v1.9-en</td><td>2026-12-07</td><td>English translation of the Chinese original; same content and boundaries; the Chinese original governs where the two differ</td></tr>
+<tr><td>v2.0-en</td><td>2026-12-07</td><td>Added a figure of the probe form factors themselves, separate from the networking figure; package grew to five files; no specification, ruling, or boundary changed</td></tr>
 </tbody></table>
 </main>
-<footer>Initial Public Disclosure v1.9-en · Generated from the Markdown source; MD and HTML carry the same content</footer>
+<footer>Initial Public Disclosure v2.0-en · Generated from the Markdown source; MD and HTML carry the same content</footer>
 </div>
 </body>
 </html>
