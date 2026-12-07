@@ -116,8 +116,8 @@ O-01–O-03 是**开放门禁**，管的是「哪一层现在能公开」。开�
 
 | 文件 | 作用 |
 |---|---|
-| [初期公开说明.html](初期公开说明.html) | 本页，公开说明的网页版 |
-| [初期公开说明.md](初期公开说明.md) | 同一份说明的源文件，便于复核与引用 |
+| [initial-public-disclosure.html](initial-public-disclosure.html) | 本页，公开说明的网页版 |
+| [initial-public-disclosure.md](initial-public-disclosure.md) | 同一份说明的源文件，便于复核与引用 |
 | [fig-three-layer-open.svg](fig-three-layer-open.svg) | 三层开放路线与 O-01–O-03 门禁图 |
 | [fig-probe-hardware-public.svg](fig-probe-hardware-public.svg) | 硬件多功能探针载体与组网关系（公开示意） |
 

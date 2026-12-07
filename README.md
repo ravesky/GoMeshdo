@@ -24,8 +24,8 @@
 
 | 文件 | 作用 |
 |---|---|
-| `初期公开说明.html` | 公开说明的网页版 |
-| `初期公开说明.md` | 同源的 Markdown，便于复核与引用 |
+| `initial-public-disclosure.html` | 公开说明的网页版 |
+| `initial-public-disclosure.md` | 同源的 Markdown，便于复核与引用 |
 | `fig-three-layer-open.svg` | 三层开放路线与开放门禁图 |
 | `fig-probe-hardware-public.svg` | 硬件多功能探针载体与组网关系（公开示意） |
 
