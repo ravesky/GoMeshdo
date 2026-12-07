@@ -12,8 +12,8 @@
 <rect x="40" y="72" width="256" height="250" rx="11" fill="#E6F1FB" stroke="#85B7EB" stroke-width="1.5"/>
 <text x="168" y="100" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="600" fill="#0C447C">无线探针</text>
 <rect x="112" y="126" width="112" height="62" rx="9" fill="#FFFFFF" stroke="#0C447C" stroke-width="2"/>
-<line x1="168" y1="126" x2="168" y2="94" stroke="#0C447C" stroke-width="2"/>
-<circle cx="168" cy="92" r="4" fill="#0C447C"/>
+<line x1="168" y1="126" x2="168" y2="112" stroke="#0C447C" stroke-width="2"/>
+<circle cx="168" cy="110" r="4" fill="#0C447C"/>
 <circle cx="132" cy="158" r="4" fill="#0C447C"/>
 <circle cx="204" cy="158" r="4" fill="#0C447C"/>
 <line x1="112" y1="205" x2="224" y2="205" stroke="#85B7EB" stroke-width="1"/>

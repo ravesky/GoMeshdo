@@ -51,16 +51,16 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <div class="wrap">
 <header>
 <h1>初期公开说明</h1>
-<div class="meta">版本 v2.0 · 2026-12-06 · 状态：P0 公开最小集（只链 P0 五件；含探针形态图、组网关系图与合作邀请；文档 CC BY 4.0；主站已发布） · Markdown / HTML / SVG 同源生成</div>
+<div class="meta">版本 v2.1 · 2026-12-06 · 状态：P0 公开最小集（只链 P0 六件；含探针形态图、组网关系图、接入位置图与合作邀请；文档 CC BY 4.0；主站已发布） · Markdown / HTML / SVG 同源生成</div>
 </header>
-<nav class="toc"><h2>目录</h2><ol><li><a href="#sec-2">1. 这份文件是什么、不是什么</a></li><li><a href="#sec-3">2. 三层开放路线</a></li><li><a href="#sec-4">3. P0 现在公开什么</a></li><li><a href="#sec-5">4. 九类契约与字段字典</a></li><li><a href="#sec-6">5. 贡献指南、行为准则、安全披露</a></li><li><a href="#sec-7">6. O-01 到 O-03，大白话</a></li><li><a href="#sec-8">7. 始终不放</a></li><li><a href="#sec-9">8. 和六级计划的关系</a></li><li><a href="#sec-10">9. 结论</a></li><li><a href="#sec-11">10. 本公开包的五件文件</a></li><li><a href="#sec-12">附录 A · 版本登记</a></li></ol></nav>
+<nav class="toc"><h2>目录</h2><ol><li><a href="#sec-2">1. 这份文件是什么、不是什么</a></li><li><a href="#sec-3">2. 三层开放路线</a></li><li><a href="#sec-4">3. P0 现在公开什么</a></li><li><a href="#sec-5">4. 九类契约与字段字典</a></li><li><a href="#sec-6">5. 贡献指南、行为准则、安全披露</a></li><li><a href="#sec-7">6. O-01 到 O-03，大白话</a></li><li><a href="#sec-8">7. 始终不放</a></li><li><a href="#sec-9">8. 和六级计划的关系</a></li><li><a href="#sec-10">9. 结论</a></li><li><a href="#sec-11">10. 本公开包的六件文件</a></li><li><a href="#sec-12">附录 A · 版本登记</a></li></ol></nav>
 <main>
 <h1 id="sec-1">初期公开说明</h1>
-<blockquote><p>版本 v2.0 · 2026-12-07 · 状态：<strong>P0 公开最小集</strong>（脱敏复核已过；开源安排已全部定稿；主站已发布）</p><p>v1.8 简介加入硬件探针形态与配图，附合作邀请结语；公开包增至四件（含硬件形态图），不改任何边界。</p><p>v1.9 文档许可改为 CC BY 4.0（署名即可、可商用可改编）；两者均允许商用；本项目当前不主张专利、如有另行发布；商标不随许可授权。</p><p>v2.0 新增「探针形态本身」图，与「组网关系」图分工；公开包增至五件，不改任何边界。</p><p>这份文件只讲「刚开始愿意公开什么」。它不是产品说明，不是使用教程，也不是发布公告。</p><p>这里没有真钥匙、真放行记录、真地址、真节点身份或真拓扑；编号只在既有文档里定位。</p></blockquote>
+<blockquote><p>版本 v2.1 · 2026-12-07 · 状态：<strong>P0 公开最小集</strong>（脱敏复核已过；开源安排已全部定稿；主站已发布）</p><p>v1.8 简介加入硬件探针形态与配图，附合作邀请结语；公开包增至四件（含硬件形态图），不改任何边界。</p><p>v1.9 文档许可改为 CC BY 4.0（署名即可、可商用可改编）；两者均允许商用；本项目当前不主张专利、如有另行发布；商标不随许可授权。</p><p>v2.0 新增「探针形态本身」图，与「组网关系」图分工；公开包增至五件，不改任何边界。</p><p>v2.1 新增「接入位置」图，展示四种挂接方式在数据通路上的位置；公开包增至六件，内部编号与接口实现不公开。</p><p>这份文件只讲「刚开始愿意公开什么」。它不是产品说明，不是使用教程，也不是发布公告。</p><p>这里没有真钥匙、真放行记录、真地址、真节点身份或真拓扑；编号只在既有文档里定位。</p></blockquote>
 <p>我们在本地宽带接入与运营商网络之间，建一套自己能掌控的网络服务基础设施：先用探针把网络问题看清，再逐步承担业务逻辑。它同时也是 Mesh 对等网络和分布式智能运行的基础设施——节点对等协作，推理放在外部，边缘只做轻量采样。</p>
 <p>现在公开的是共同语言：四域模型（观测 / 契约 / 推理 / 执行）、九类消息契约的字段结构，以及渐进开放的路线与规则。不公开能直接组网或绕过放行的部分。</p>
 <p>做本地网络自主可控、对等组网、边缘采样或分布式智能的朋友，欢迎按编号讨论、按规则贡献。</p>
-<p>我们也有硬件探针形态产品：把轻量采样能力做成可直接部署的硬件载体，让可信节点有真实的落点。下面两张图只讲形态本身与组网关系，不给出接口实现、密钥、放行记录或真实节点信息。</p>
+<p>我们也有硬件探针形态产品：把轻量采样能力做成可直接部署的硬件载体，让可信节点有真实的落点。下面三张图只讲形态本身、组网关系与接入位置，不给出内部编号、接口实现、密钥、放行记录或真实节点信息。</p>
 <figure><svg width="100%" viewBox="0 0 900 452" role="img" xmlns="http://www.w3.org/2000/svg">
 <title>硬件多功能探针载体与组网关系（公开示意图）</title>
 <desc>三种轻量探针形态：无线探针、网线探针、USB 网卡探针。它们作为可信节点，配合本地语言模型与前置云服务器，形成自服务、跨中心、多节点的分布式去中心化组网。只讲形态与用途，不给出接口实现、密钥、放行记录与真实节点信息。</desc>
@@ -103,7 +103,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <rect x="40" y="384" width="820" height="48" rx="9" fill="#FFFFFF" stroke="#C9D3E0" stroke-width="1.5"/>
 <text x="60" y="413" font-family="var(--doc-sans, sans-serif)" font-size="12" fill="#475569">本图为公开示意：不含接口实现、密钥、放行记录、真实节点身份与拓扑。</text>
 
-<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">公开包新增的第四件文件；与三层开放路线图同属 P0 最小集。</text>
+<text x="40" y="448" font-family="var(--doc-sans, sans-serif)" font-size="11" fill="#7a8596">公开 P0 最小集配图；与三层开放路线图、探针形态图同属公开包。</text>
 </svg>
 <figcaption>图 2 · 硬件多功能探针载体与组网关系（公开示意）</figcaption></figure>
 <p>本项目已经初步成形，通过硬件多功能探针载体，本地LLM和前置云服务器，构建了多个可信节点的自服务和分布式去中心化组网模式。后续有很多可能性的商业模式，任何对分布式Mesh网络有兴趣，希望组建跨中心多节点和探讨分布式智能的下一步，请和我们再联系！</p>
@@ -229,16 +229,17 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 </tbody></table>
 <h2 id="sec-10">9. 结论</h2>
 <ol><li>P0 只给同道能对接的语言，不给能直接组网或绕过放行的东西。</li><li>三层开放按 O-01 → O-02 → O-03 逐级走，上一级不过不放下一级。</li><li>真实密钥、真实放行记录、真实节点身份与拓扑、任何「已对外启用」状态，三层都不放。</li><li>本文件是 <strong>P0 公开稿</strong>；O-01 复核已过并完成签署，主站已发布，Gitee 镜像待同步。</li></ol>
-<h2 id="sec-11">10. 本公开包的五件文件</h2>
-<p>本页只链下面五件，都是 P0 最小集；不链任何全文规格、审核材料或真实值。</p>
+<h2 id="sec-11">10. 本公开包的六件文件</h2>
+<p>本页只链下面六件，都是 P0 最小集；不链任何全文规格、审核材料或真实值。</p>
 <table><thead><tr><th>文件</th><th>作用</th></tr></thead><tbody>
 <tr><td><a href="initial-public-disclosure.html">initial-public-disclosure.html</a></td><td>本页，公开说明的网页版</td></tr>
 <tr><td><a href="initial-public-disclosure.md">initial-public-disclosure.md</a></td><td>同一份说明的源文件，便于复核与引用</td></tr>
 <tr><td><a href="fig-three-layer-open.svg">fig-three-layer-open.svg</a></td><td>三层开放路线与 O-01–O-03 门禁图</td></tr>
 <tr><td><a href="fig-probe-hardware-public.svg">fig-probe-hardware-public.svg</a></td><td>组网关系：三种形态如何组成可信节点与多节点网络（公开示意）</td></tr>
 <tr><td><a href="fig-probe-form-factor.svg">fig-probe-form-factor.svg</a></td><td>探针形态本身：无线 / 网线 / USB 网卡三种硬件形态（公开示意）</td></tr>
+<tr><td><a href="fig-probe-topology.svg">fig-probe-topology.svg</a></td><td>接入位置：四种挂接方式在上网数据通路上的位置（公开示意）</td></tr>
 </tbody></table>
-<p>公开入口另由 <code>公开入口页.html</code> 承担，它同样只链这五件；脱敏复核已闭合、开源安排已全部定稿，仍待仓库建立后才对外发布。</p>
+<p>公开入口另由 <code>公开入口页.html</code> 承担，它同样只链这六件；脱敏复核已闭合、开源安排已全部定稿，仍待仓库建立后才对外发布。</p>
 <h2 id="sec-12">附录 A · 版本登记</h2>
 <table><thead><tr><th>版本</th><th>日期</th><th>内容</th></tr></thead><tbody>
 <tr><td>v1.0</td><td>2026-12-06</td><td>首次成文：P0 公开最小集、九类契约字段形状、三层开放图、O-01–O-03 白话、始终不放清单</td></tr>
@@ -251,9 +252,10 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <tr><td>v1.7</td><td>2026-12-06</td><td>公开面只保留实际用到的编号族，各节已自带解释；公开包仍只链三件，不改任何边界</td></tr>
 <tr><td>v1.8</td><td>2026-12-06</td><td>简介加入硬件探针形态与配图、合作邀请结语；公开包增至四件；无型号 / 价格 / 内部编号 / 真实值</td></tr>
 <tr><td>v2.0</td><td>2026-12-07</td><td>新增探针形态本身图，与组网关系图分工；公开包增至五件；不改任何规格、裁定与边界</td></tr>
+<tr><td>v2.1</td><td>2026-12-07</td><td>新增接入位置图，展示四种挂接方式在数据通路上的位置；公开包增至六件；内部编号、接口实现与真实节点不公开</td></tr>
 </tbody></table>
 </main>
-<footer>初期公开说明 v2.0 · 本页由 Markdown 源文件机械生成，MD 与 HTML 内容一致</footer>
+<footer>初期公开说明 v2.1 · 本页由 Markdown 源文件机械生成，MD 与 HTML 内容一致</footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,55 @@
+<svg width="100%" viewBox="0 0 900 372" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>探针在网络中的接入位置（公开示意）</title>
+<desc>用户上网数据通路在上，探针以四种方式挂接并只上报不写配置；不给出接口实现、密钥、放行记录与真实节点信息。</desc>
+<defs>
+<marker id="fig-topo-zh-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<rect data-canvas="light" x="0" y="0" width="900" height="372" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="sans-serif" font-size="13" font-weight="500" fill="#1e2430">图 4 · 探针在网络中的接入位置</text>
+
+<rect x="40" y="46" width="840" height="62" rx="12" fill="#f2f5f9" stroke="#a8b1c0" stroke-width="0.8"/>
+<text x="56" y="66" font-family="sans-serif" font-size="12" fill="#55606f">用户数据面 · 上网通路（探针不串接时完全不经过，也不改变这条通路）</text>
+<text x="90" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">终端</text>
+<text x="260" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">LAN</text>
+<text x="430" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">出口网关</text>
+<text x="600" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">光猫</text>
+<text x="770" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">运营商 / 互联网</text>
+<path d="M155 78 L195 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-zh-arrow)"/>
+<path d="M325 78 L365 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-zh-arrow)"/>
+<path d="M495 78 L535 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-zh-arrow)"/>
+<path d="M665 78 L705 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-zh-arrow)"/>
+
+<path d="M137 108 L137 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M352 108 L352 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M567 108 L567 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M782 108 L782 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+
+<rect x="40" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="56" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">镜像口旁路</text>
+<text x="56" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">被动全量采样</text>
+<text x="56" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">需交换机支持</text>
+
+<rect x="255" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="271" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">单臂旁路</text>
+<text x="271" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">主动测量自身路径</text>
+<text x="271" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">接入简单</text>
+
+<rect x="470" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="486" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">网关内嵌</text>
+<text x="486" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">状态可见性最全</text>
+<text x="486" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">依托自有网关</text>
+
+<rect x="685" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="701" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">串接透明桥</text>
+<text x="701" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">单向时延精度最高</text>
+<text x="701" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">需硬件旁路保障</text>
+
+<path d="M450 234 L450 272" fill="none" stroke="#55606f" stroke-width="1.4" marker-end="url(#fig-topo-zh-arrow)"/>
+<text x="462" y="256" font-family="sans-serif" font-size="11" fill="#55606f">只上报，不写配置</text>
+
+<rect x="40" y="272" width="840" height="62" rx="12" fill="#085041" stroke="#5DCAA5" stroke-width="0.8"/>
+<text x="56" y="294" font-family="sans-serif" font-size="13" font-weight="500" fill="#E1F5EE">探针只上报，不写配置、不改变用户上网通路</text>
+<text x="56" y="316" font-family="sans-serif" font-size="11" fill="#9FE1CB">公开示意：不含接口实现、密钥、放行记录、真实节点身份与拓扑</text>
+</svg>

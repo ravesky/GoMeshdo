@@ -1,0 +1,55 @@
+<svg width="100%" viewBox="0 0 900 372" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Probe connection positions in the network (public illustration)</title>
+<desc>The user internet path is at the top; probes attach in four ways and only report, never write configuration. No interface implementation, keys, authorization records, or real node information.</desc>
+<defs>
+<marker id="fig-topo-en-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<rect data-canvas="light" x="0" y="0" width="900" height="372" rx="0" fill="#FFFFFF"/>
+<text x="40" y="30" font-family="sans-serif" font-size="13" font-weight="500" fill="#1e2430">Figure 4 · Probe connection positions in the network</text>
+
+<rect x="40" y="46" width="840" height="62" rx="12" fill="#f2f5f9" stroke="#a8b1c0" stroke-width="0.8"/>
+<text x="56" y="66" font-family="sans-serif" font-size="12" fill="#55606f">User data plane · internet path (not traversed when a probe is not in-line; never changed by the probe)</text>
+<text x="90" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">Endpoint</text>
+<text x="260" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">LAN</text>
+<text x="430" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">Gateway</text>
+<text x="600" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">Modem</text>
+<text x="770" y="92" font-family="sans-serif" font-size="13" fill="#1e2430" text-anchor="middle">Carrier / Internet</text>
+<path d="M155 78 L195 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-en-arrow)"/>
+<path d="M325 78 L365 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-en-arrow)"/>
+<path d="M495 78 L535 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-en-arrow)"/>
+<path d="M665 78 L705 78" fill="none" stroke="#55606f" stroke-width="1.2" marker-end="url(#fig-topo-en-arrow)"/>
+
+<path d="M137 108 L137 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M352 108 L352 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M567 108 L567 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M782 108 L782 168" fill="none" stroke="#a8b1c0" stroke-width="1" stroke-dasharray="4 4"/>
+
+<rect x="40" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="56" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">Mirror-port bypass</text>
+<text x="56" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">Passive full sampling</text>
+<text x="56" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">Needs switch support</text>
+
+<rect x="255" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="271" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">One-arm bypass</text>
+<text x="271" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">Actively measures own path</text>
+<text x="271" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">Simple to attach</text>
+
+<rect x="470" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="486" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">Gateway-embedded</text>
+<text x="486" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">Broadest status visibility</text>
+<text x="486" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">Runs on an owned gateway</text>
+
+<rect x="685" y="168" width="195" height="66" rx="9" fill="#0C447C" stroke="#85B7EB" stroke-width="0.8"/>
+<text x="701" y="190" font-family="sans-serif" font-size="13" font-weight="500" fill="#E6F1FB">In-line transparent bridge</text>
+<text x="701" y="210" font-family="sans-serif" font-size="11" fill="#B5D4F4">Highest one-way delay accuracy</text>
+<text x="701" y="226" font-family="sans-serif" font-size="11" fill="#B5D4F4">Needs hardware bypass</text>
+
+<path d="M450 234 L450 272" fill="none" stroke="#55606f" stroke-width="1.4" marker-end="url(#fig-topo-en-arrow)"/>
+<text x="462" y="256" font-family="sans-serif" font-size="11" fill="#55606f">Reports only, never writes configuration</text>
+
+<rect x="40" y="272" width="840" height="62" rx="12" fill="#085041" stroke="#5DCAA5" stroke-width="0.8"/>
+<text x="56" y="294" font-family="sans-serif" font-size="13" font-weight="500" fill="#E1F5EE">Probes only report; they never write configuration or change the internet path</text>
+<text x="56" y="316" font-family="sans-serif" font-size="11" fill="#9FE1CB">Public illustration: no interface implementation, keys, authorization records, real node identities, or topology</text>
+</svg>

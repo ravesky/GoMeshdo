@@ -61,24 +61,25 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 <div class="wrap">
 <header>
 <h1>公开入口 · P0 最小集候选稿</h1>
-<div class="meta">候选公开稿 · 未发布仓库 · 本页只链 P0 五件</div>
+<div class="meta">候选公开稿 · 未发布仓库 · 本页只链 P0 六件</div>
 </header>
 <main>
 <section>
 <h2 id="about">项目简介</h2>
-<p class="intro">我们在本地宽带接入与运营商网络之间，建一套自己能掌控的网络服务基础设施：先用探针把网络问题看清，再逐步承担业务逻辑。它同时也是 Mesh 对等网络和分布式智能运行的基础设施——节点对等协作，推理放在外部，边缘只做轻量采样。</p><p class="intro">现在公开的是共同语言：四域模型（观测 / 契约 / 推理 / 执行）、九类消息契约的字段结构，以及渐进开放的路线与规则。不公开能直接组网或绕过放行的部分。</p><p class="intro">做本地网络自主可控、对等组网、边缘采样或分布式智能的朋友，欢迎按编号讨论、按规则贡献。</p><p class="intro">我们也有硬件探针形态产品：把轻量采样能力做成可直接部署的硬件载体，让可信节点有真实的落点。下面两张图只讲形态本身与组网关系，不给出接口实现、密钥、放行记录或真实节点信息。</p>
+<p class="intro">我们在本地宽带接入与运营商网络之间，建一套自己能掌控的网络服务基础设施：先用探针把网络问题看清，再逐步承担业务逻辑。它同时也是 Mesh 对等网络和分布式智能运行的基础设施——节点对等协作，推理放在外部，边缘只做轻量采样。</p><p class="intro">现在公开的是共同语言：四域模型（观测 / 契约 / 推理 / 执行）、九类消息契约的字段结构，以及渐进开放的路线与规则。不公开能直接组网或绕过放行的部分。</p><p class="intro">做本地网络自主可控、对等组网、边缘采样或分布式智能的朋友，欢迎按编号讨论、按规则贡献。</p><p class="intro">我们也有硬件探针形态产品：把轻量采样能力做成可直接部署的硬件载体，让可信节点有真实的落点。下面三张图只讲形态本身、组网关系与接入位置，不给出内部编号、接口实现、密钥、放行记录或真实节点信息。</p>
 <figure><img src="fig-probe-form-factor.svg" alt="三种探针硬件形态本身（公开示意）"><figcaption>图 3 · 三种探针硬件形态本身（公开示意）</figcaption></figure>
 <figure><img src="fig-probe-hardware-public.svg" alt="硬件多功能探针载体与组网关系（公开示意）"><figcaption>图 2 · 硬件多功能探针载体与组网关系（公开示意）</figcaption></figure>
+<figure><img src="fig-probe-topology.svg" alt="探针在网络中的接入位置（公开示意）"><figcaption>图 4 · 探针在网络中的接入位置（公开示意）</figcaption></figure>
 <p class="intro">本项目已经初步成形，通过硬件多功能探针载体，本地LLM和前置云服务器，构建了多个可信节点的自服务和分布式去中心化组网模式。后续有很多可能性的商业模式，任何对分布式Mesh网络有兴趣，希望组建跨中心多节点和探讨分布式智能的下一步，请和我们再联系！</p>
 </section>
 <section>
 <h2 id="scope">开放范围</h2>
-<p class="notice">本页只提供下面五件 P0 最小集材料。不提供全文规格、不提供审核材料、不提供任何真实值；
-五件之外的内容按 P1 / P2 门禁逐级放行。本页不是发布公告，仓库未发布。</p>
+<p class="notice">本页只提供下面六件 P0 最小集材料。不提供全文规格、不提供审核材料、不提供任何真实值；
+六件之外的内容按 P1 / P2 门禁逐级放行。本页不是发布公告，仓库未发布。</p>
 </section>
 <section>
-<h2 id="files">五件文件</h2>
-<a class="filecard" href="initial-public-disclosure.html"><b>公开说明网页版</b><span>P0 主文档：定位、三层开放、九类契约字段形状、门禁白话、始终不放。</span><br><code>initial-public-disclosure.html</code></a><a class="filecard" href="initial-public-disclosure.md"><b>公开说明源文件</b><span>与网页版同源的 Markdown，便于复核、引用与离线阅读。</span><br><code>initial-public-disclosure.md</code></a><a class="filecard" href="fig-three-layer-open.svg"><b>三层开放路线图</b><span>内部状态 → O-01 → P0 → O-02 → P1 → O-03 → P2，含始终不放带。</span><br><code>fig-three-layer-open.svg</code></a><a class="filecard" href="fig-probe-hardware-public.svg"><b>组网关系示意图</b><span>无线 / 网线 / USB 网卡三种形态如何组成可信节点与多节点网络；只讲关系，无型号与真实节点。</span><br><code>fig-probe-hardware-public.svg</code></a><a class="filecard" href="fig-probe-form-factor.svg"><b>探针形态示意图</b><span>无线 / 网线 / USB 网卡三种硬件形态本身；只画形态，无型号、价格与内部编号。</span><br><code>fig-probe-form-factor.svg</code></a>
+<h2 id="files">六件文件</h2>
+<a class="filecard" href="initial-public-disclosure.html"><b>公开说明网页版</b><span>P0 主文档：定位、三层开放、九类契约字段形状、门禁白话、始终不放。</span><br><code>initial-public-disclosure.html</code></a><a class="filecard" href="initial-public-disclosure.md"><b>公开说明源文件</b><span>与网页版同源的 Markdown，便于复核、引用与离线阅读。</span><br><code>initial-public-disclosure.md</code></a><a class="filecard" href="fig-three-layer-open.svg"><b>三层开放路线图</b><span>内部状态 → O-01 → P0 → O-02 → P1 → O-03 → P2，含始终不放带。</span><br><code>fig-three-layer-open.svg</code></a><a class="filecard" href="fig-probe-hardware-public.svg"><b>组网关系示意图</b><span>无线 / 网线 / USB 网卡三种形态如何组成可信节点与多节点网络；只讲关系，无型号与真实节点。</span><br><code>fig-probe-hardware-public.svg</code></a><a class="filecard" href="fig-probe-form-factor.svg"><b>探针形态示意图</b><span>无线 / 网线 / USB 网卡三种硬件形态本身；只画形态，无型号、价格与内部编号。</span><br><code>fig-probe-form-factor.svg</code></a><a class="filecard" href="fig-probe-topology.svg"><b>接入位置示意图</b><span>四种挂接方式在上网数据通路上的位置；只讲位置，不写接口实现与真实节点。</span><br><code>fig-probe-topology.svg</code></a>
 </section>
 <section>
 <h2 id="boundary">边界</h2>
@@ -89,7 +90,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--doc-border);c
 </ul>
 </section>
 </main>
-<footer>公开入口页 v1.7 · 2026-12-07 · 只链 P0 五件 · 候选公开稿，未发布</footer>
+<footer>公开入口页 v1.8 · 2026-12-07 · 只链 P0 六件 · 候选公开稿，未发布</footer>
 </div>
 </body>
 </html>

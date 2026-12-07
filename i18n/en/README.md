@@ -8,11 +8,13 @@ What is public now is the common language: the four-domain model (observation / 
 
 If you are working on local network autonomy, peer-to-peer networking, edge sampling, or distributed intelligence, you are welcome to discuss by topic and contribute under the rules.
 
-We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The two figures below cover only the form factors and the networking relationship; they give no interface implementation, keys, authorization records, or real node information.
+We also have a hardware probe form factor: lightweight sampling capability made into a directly deployable hardware carrier, so trusted nodes have a real place to land. The three figures below cover only the form factors, the networking relationship, and the connection positions; they give no internal labels, interface implementation, keys, authorization records, or real node information.
 
 ![Three probe hardware form factors (public illustration)](fig-probe-form-factor.svg)
 
 ![Hardware multifunction probe carrier and networking relationship (public illustration)](fig-probe-hardware-public.svg)
+
+![Probe connection positions in the network (public illustration)](fig-probe-topology.svg)
 
 The project has taken initial shape: through the hardware multifunction probe carrier, a local LLM, and a front-end cloud server, we have built a self-service and decentralized distributed networking model across multiple trusted nodes. There are many possible business models ahead. If you are interested in distributed Mesh networks, in building cross-center multi-node networks, or in exploring the next steps of distributed intelligence, please get in touch with us!
 
@@ -31,6 +33,7 @@ The public package (at the repository root) contains:
 | `fig-three-layer-open.svg` | Three-tier opening path and gate diagram |
 | `fig-probe-hardware-public.svg` | Networking: how the three forms become trusted nodes in a multi-node network (public illustration) |
 | `fig-probe-form-factor.svg` | Probe form factors themselves: wireless / ethernet / USB NIC hardware forms (public illustration) |
+| `fig-probe-topology.svg` | Connection positions: where four attachment methods sit on the internet path (public illustration) |
 
 First the interface and the language, not the entry point or the running state. A tier is not opened until the one before it passes; "all public content" does not mean "all secrets".
 
